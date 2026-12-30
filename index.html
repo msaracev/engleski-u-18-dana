@@ -1,0 +1,2344 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engleski u 18 dana — od početka do sigurnosti</title>
+<meta name="description" content="Interaktivni kurs engleskog za početnike: 18 lekcija o sadašnjosti, prošlosti i budućnosti, sa rječnikom, gramatikom, vježbama i kratkim tekstovima. Teže riječi u tekstu dodirneš za prijevod na bosanski.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=chillax@500,600,700&f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --text-xs: clamp(0.75rem, 0.7rem + 0.2vw, 0.8125rem);
+  --text-sm: clamp(0.8125rem, 0.78rem + 0.25vw, 0.9375rem);
+  --text-base: clamp(0.9375rem, 0.9rem + 0.3vw, 1.0625rem);
+  --text-lg: clamp(1.0625rem, 1rem + 0.5vw, 1.3125rem);
+  --text-xl: clamp(1.375rem, 1.2rem + 0.9vw, 1.875rem);
+  --text-2xl: clamp(1.75rem, 1.35rem + 1.8vw, 2.5rem);
+  --space-1:0.25rem; --space-2:0.5rem; --space-3:0.75rem; --space-4:1rem;
+  --space-5:1.25rem; --space-6:1.5rem; --space-8:2rem; --space-10:2.5rem;
+  --space-12:3rem; --space-16:4rem; --space-20:5rem;
+  --bg:#fbf6ec;
+  --surface:#fffdf8;
+  --surface-2:#fffaef;
+  --offset:#f4ebdb;
+  --offset-2:#ece0cc;
+  --border:#e4d7c1;
+  --border-strong:#d3c2a6;
+  --text:#241d16;
+  --muted:#6d5f51;
+  --faint:#756757;
+  --primary:#1d4e6f;
+  --primary-hover:#143a56;
+  --primary-soft:#e0eaf3;
+  --teal:#0d6a63;
+  --teal-soft:#d8ece9;
+  --gold:#b07d0a;
+  --gold-soft:#f9edd1;
+  --success:#3c7427;
+  --success-soft:#e3efd9;
+  --error:#a8283c;
+  --error-soft:#f8dfe1;
+  --radius-sm:0.375rem; --radius-md:0.625rem; --radius-lg:1rem; --radius-xl:1.375rem;
+  --transition:180ms cubic-bezier(0.16,1,0.3,1);
+  --shadow-sm:0 1px 2px rgba(60,40,20,0.06);
+  --shadow-md:0 4px 14px rgba(60,40,20,0.08);
+  --shadow-lg:0 16px 40px rgba(60,40,20,0.12);
+  --content:1000px;
+  --font-display:'Chillax','General Sans',system-ui,sans-serif;
+  --font-body:'General Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:none;text-size-adjust:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;scroll-behavior:smooth}
+body{min-height:100dvh;font-family:var(--font-body);font-size:var(--text-base);line-height:1.6;color:var(--text);
+  background:
+    radial-gradient(1100px 500px at 85% -10%, #fdf1dd 0%, rgba(253,241,221,0) 60%),
+    radial-gradient(900px 500px at 0% 0%, #f7ece0 0%, rgba(247,236,224,0) 55%),
+    var(--bg);
+  background-attachment:fixed;}
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.14;font-weight:600;letter-spacing:-0.012em;text-wrap:balance}
+p,li{text-wrap:pretty}
+button{cursor:pointer;background:none;border:none;color:inherit;font:inherit}
+input,button,select,textarea{font-family:inherit}
+a{color:var(--primary)}
+svg{display:block}
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:var(--radius-sm)}
+::selection{background:rgba(168,60,22,0.18)}
+.wrap{width:100%;max-width:var(--content);margin-inline:auto;padding-inline:clamp(var(--space-4),4vw,var(--space-8))}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:40;background:rgba(251,246,236,0.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);min-height:62px}
+.brand{display:flex;align-items:center;gap:var(--space-3);border-radius:var(--radius-md);padding:var(--space-1) var(--space-1)}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(150deg,var(--primary),#d3703a);display:grid;place-items:center;box-shadow:var(--shadow-sm);flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.05;text-align:left}
+.brand-name{font-family:var(--font-display);font-weight:700;font-size:var(--text-sm);letter-spacing:0.01em}
+.brand-sub{font-size:var(--text-xs);color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+.stats{display:flex;align-items:center;gap:var(--space-2)}
+.stat{display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-size:var(--text-sm);font-weight:600;font-variant-numeric:tabular-nums;box-shadow:var(--shadow-sm)}
+.stat svg{color:var(--primary);flex:none}
+.stat.gold svg{color:var(--gold)}
+
+/* ---------- shared ---------- */
+.eyebrow{font-size:var(--text-xs);letter-spacing:0.14em;text-transform:uppercase;color:var(--primary);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);padding:11px 20px;border-radius:999px;font-size:var(--text-sm);font-weight:600;border:1px solid transparent;transition:background var(--transition),border-color var(--transition),transform var(--transition),box-shadow var(--transition);white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--primary);color:#fff9f3;box-shadow:0 6px 18px rgba(168,60,22,0.22)}
+.btn-primary:hover{background:var(--primary-hover)}
+.btn-primary:disabled{background:var(--offset-2);color:var(--faint);box-shadow:none;cursor:not-allowed}
+.btn-ghost{background:var(--surface);border-color:var(--border);color:var(--text);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{border-color:var(--border-strong);background:var(--surface-2)}
+.btn-sm{padding:8px 14px;font-size:var(--text-xs)}
+.btn-link{color:var(--muted);font-size:var(--text-sm);text-decoration:underline;text-underline-offset:3px;padding:var(--space-1)}
+.btn-link:hover{color:var(--primary)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-xl);box-shadow:var(--shadow-sm)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:var(--text-xs);font-weight:600;background:var(--offset);color:var(--muted);letter-spacing:0.02em}
+.chip.teal{background:var(--teal-soft);color:var(--teal)}
+.chip.gold{background:var(--gold-soft);color:var(--gold)}
+.chip.terra{background:var(--primary-soft);color:var(--primary)}
+.chip.ok{background:var(--success-soft);color:var(--success)}
+.divider{height:1px;background:var(--border);border:0}
+
+/* ---------- home ---------- */
+.hero{position:relative;margin-top:var(--space-8);border-radius:var(--radius-xl);overflow:hidden;border:1px solid var(--border);
+  background:linear-gradient(160deg,#fffdf8 0%,#fdf3e6 55%,#f9e8d8 100%);box-shadow:var(--shadow-md)}
+.hero-inner{padding:clamp(var(--space-6),5vw,var(--space-12));display:flex;flex-direction:column;gap:var(--space-5);align-items:flex-start;position:relative;z-index:1}
+.hero h1{font-size:var(--text-2xl);max-width:22ch}
+.hero p{color:var(--muted);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:var(--space-3)}
+.hero-deco{position:absolute;right:-40px;top:-30px;width:320px;height:320px;opacity:0.5;pointer-events:none}
+.today{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);margin-top:var(--space-2)}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-3);margin-top:var(--space-6)}
+.statcard{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:var(--space-4);display:flex;flex-direction:column;gap:2px;box-shadow:var(--shadow-sm)}
+.statcard .n{font-family:var(--font-display);font-size:var(--text-xl);font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+.statcard .l{font-size:var(--text-xs);color:var(--muted);letter-spacing:0.04em;text-transform:uppercase}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--space-4);margin:var(--space-10) 0 var(--space-4);flex-wrap:wrap}
+.section-head h2{font-size:var(--text-xl)}
+.section-head p{color:var(--muted);font-size:var(--text-sm);margin-top:2px}
+.grid-lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:var(--space-4)}
+.lcard{position:relative;text-align:left;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:var(--space-5);display:flex;flex-direction:column;gap:var(--space-3);box-shadow:var(--shadow-sm);transition:transform var(--transition),box-shadow var(--transition),border-color var(--transition);overflow:hidden}
+.lcard:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:var(--border-strong)}
+.lcard::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--offset-2)}
+.lcard.done::before{background:linear-gradient(90deg,var(--success),#6aa848)}
+.lcard.next::before{background:linear-gradient(90deg,var(--primary),#e08a4e)}
+.lcard-top{display:flex;align-items:center;justify-content:space-between;gap:var(--space-2)}
+.lc-day{font-size:var(--text-xs);font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--faint)}
+.lcard h3{font-size:var(--text-lg);line-height:1.24}
+.lcard .lc-desc{font-size:var(--text-sm);color:var(--muted);min-height:2.6em}
+.lcard-foot{display:flex;align-items:center;justify-content:space-between;gap:var(--space-2);margin-top:auto;padding-top:var(--space-2);border-top:1px solid var(--border)}
+.stars{display:flex;gap:2px}
+.stars span{display:inline-flex}
+.stars svg{width:14px;height:14px}
+.lc-status{font-size:var(--text-xs);font-weight:600;color:var(--muted)}
+.lc-status.done{color:var(--success)}
+
+/* ---------- lesson ---------- */
+.lesson-top{margin-top:var(--space-6)}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:var(--text-sm);color:var(--muted);font-weight:600;padding:6px 0;border-radius:var(--radius-sm)}
+.back:hover{color:var(--primary)}
+.lesson-title{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--space-4);margin-top:var(--space-4);flex-wrap:wrap}
+.lesson-title h1{font-size:var(--text-xl);max-width:24ch}
+.lesson-title p{color:var(--muted);font-size:var(--text-sm);margin-top:var(--space-2);max-width:58ch}
+.stepper{display:flex;gap:6px;margin-top:var(--space-5);flex-wrap:wrap}
+.steppill{display:flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-size:var(--text-xs);font-weight:600;color:var(--muted);transition:all var(--transition)}
+.steppill .dot{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:var(--offset);color:var(--faint);font-size:10px;font-weight:700;flex:none}
+.steppill.active{border-color:var(--primary);color:var(--primary);background:var(--primary-soft)}
+.steppill.active .dot{background:var(--primary);color:#fff8f2}
+.steppill.complete .dot{background:var(--success);color:#fff}
+.steppill.complete{color:var(--success);border-color:#cddfc2;background:var(--success-soft)}
+.stage{margin-top:var(--space-6);scroll-margin-top:90px}
+.stage-head{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--space-4);margin-bottom:var(--space-4);flex-wrap:wrap}
+.stage-head h2{font-size:var(--text-lg)}
+.stage-head p{font-size:var(--text-sm);color:var(--muted);margin-top:2px}
+.progressline{height:6px;border-radius:999px;background:var(--offset);overflow:hidden;margin-top:var(--space-4)}
+.progressline span{display:block;height:100%;background:linear-gradient(90deg,var(--primary),#e09155);border-radius:999px;transition:width 400ms cubic-bezier(0.16,1,0.3,1)}
+
+/* vocab */
+.vocab-wrap{display:flex;flex-direction:column;gap:var(--space-4);align-items:center}
+.flashcard{width:100%;max-width:520px;min-height:236px;perspective:1400px;cursor:pointer;background:none;border:none;padding:0;text-align:center}
+.flash-inner{position:relative;width:100%;min-height:236px;transition:transform 560ms cubic-bezier(0.16,1,0.3,1);transform-style:preserve-3d}
+.flashcard.flipped .flash-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:var(--radius-xl);border:1px solid var(--border);background:var(--surface);box-shadow:var(--shadow-md);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--space-3);padding:var(--space-8) var(--space-6)}
+.face.back{transform:rotateY(180deg);background:linear-gradient(165deg,var(--surface),var(--surface-2))}
+.face .word{font-family:var(--font-display);font-size:var(--text-2xl);font-weight:600;line-height:1.1}
+.face .pos{font-size:var(--text-xs);text-transform:uppercase;letter-spacing:0.12em;color:var(--faint)}
+.face .trans{font-size:var(--text-xl);font-family:var(--font-display);color:var(--teal)}
+.face .ex{font-size:var(--text-sm);color:var(--muted);max-width:34ch}
+.face .ex strong{color:var(--text);font-weight:600}
+.face .hint-tap{font-size:var(--text-xs);color:var(--faint);letter-spacing:0.06em;text-transform:uppercase}
+.cardcount{font-size:var(--text-xs);color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;font-weight:600}
+.vocab-nav{display:flex;align-items:center;gap:var(--space-3)}
+.spk{width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;color:var(--teal);flex:none;box-shadow:var(--shadow-sm)}
+.spk:hover{background:var(--teal-soft);border-color:#bcdad5}
+.spk.sm{width:28px;height:28px}
+.spk svg{width:16px;height:16px}
+.vocab-done{width:100%;max-width:520px;display:flex;flex-direction:column;gap:var(--space-3);align-items:center;text-align:center}
+.vocab-done p{color:var(--muted);font-size:var(--text-sm)}
+
+/* grammar */
+.grammar-card{padding:clamp(var(--space-5),3vw,var(--space-8));display:flex;flex-direction:column;gap:var(--space-5)}
+.grammar-card h3{font-size:var(--text-lg);color:var(--primary)}
+.grammar-card p{color:var(--muted);max-width:66ch}
+.rule-box{background:var(--teal-soft);border-left:3px solid var(--teal);border-radius:var(--radius-md);padding:var(--space-4);font-size:var(--text-sm);color:#0b4a45}
+.rule-box strong{color:var(--teal)}
+table.conj{width:100%;border-collapse:collapse;font-size:var(--text-sm);background:var(--surface);border-radius:var(--radius-md);overflow:hidden}
+table.conj th,table.conj td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--border)}
+table.conj th{background:var(--offset);font-size:var(--text-xs);text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);font-weight:700}
+table.conj td:first-child{color:var(--muted);width:34%}
+table.conj td strong{color:var(--primary);font-weight:600}
+table.conj tr:last-child td{border-bottom:none}
+table.conj tr:hover td{background:var(--surface-2)}
+.bullets{display:flex;flex-direction:column;gap:var(--space-2);list-style:none}
+.bullets li{position:relative;padding-left:var(--space-5);font-size:var(--text-sm);color:var(--text)}
+.bullets li::before{content:"";position:absolute;left:4px;top:0.6em;width:7px;height:7px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.examples{display:flex;flex-direction:column;gap:var(--space-2)}
+.example{display:flex;align-items:flex-start;gap:var(--space-3);padding:var(--space-3) var(--space-4);background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-md)}
+.example .ex-text{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.example .es{font-weight:600;font-size:var(--text-base)}
+.example .en{font-size:var(--text-sm);color:var(--muted)}
+
+/* blanks */
+.blanks{display:flex;flex-direction:column;gap:var(--space-3)}
+.blank-item{border:1px solid var(--border);border-radius:var(--radius-lg);padding:var(--space-4) var(--space-5);background:var(--surface);transition:border-color var(--transition),background var(--transition)}
+.blank-item.correct{border-color:#bcd8ab;background:linear-gradient(180deg,var(--surface),var(--success-soft))}
+.blank-item.wrong{border-color:#e7bcc3;background:linear-gradient(180deg,var(--surface),var(--error-soft))}
+.blank-item.almost{border-color:#e8d1a0;background:linear-gradient(180deg,var(--surface),var(--gold-soft))}
+.blank-row{display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap}
+.sentence{font-size:var(--text-base);flex:1;min-width:220px;line-height:2}
+.blank-input{width:min(100%,var(--w,150px));padding:6px 10px;border:none;border-bottom:2px solid var(--border-strong);background:transparent;font-weight:600;color:var(--primary);font-size:var(--text-base);border-radius:0;text-align:center;transition:border-color var(--transition),background var(--transition)}
+.blank-input::placeholder{color:var(--faint);font-weight:400}
+.blank-input:focus{outline:none;border-color:var(--primary);background:var(--primary-soft)}
+.blank-input:disabled{color:var(--text);border-color:transparent;background:transparent}
+.blank-hint{font-size:var(--text-xs);color:var(--faint);font-style:italic}
+.blank-feedback{margin-top:var(--space-2);font-size:var(--text-sm);display:none;align-items:flex-start;gap:var(--space-2);line-height:1.5}
+.blank-feedback.show{display:flex}
+.blank-feedback svg{flex:none;margin-top:3px}
+.blank-feedback.ok{color:var(--success)}
+.blank-feedback.bad{color:var(--error)}
+.blank-feedback.almost{color:var(--gold)}
+.blank-feedback .tr{color:var(--muted);font-weight:400}
+.blank-actions{display:flex;gap:var(--space-2);margin-top:var(--space-3);flex-wrap:wrap;align-items:center}
+
+/* quiz */
+.quiz-card{padding:clamp(var(--space-5),3vw,var(--space-8));display:flex;flex-direction:column;gap:var(--space-5)}
+.quiz-meta{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);font-size:var(--text-xs);color:var(--muted);letter-spacing:0.06em;text-transform:uppercase;font-weight:600}
+.dots{display:flex;gap:5px}
+.dots span{width:7px;height:7px;border-radius:50%;background:var(--offset-2)}
+.dots span.on{background:var(--primary)}
+.dots span.ok{background:var(--success)}
+.dots span.no{background:var(--error)}
+.qtext{font-family:var(--font-display);font-size:var(--text-lg);font-weight:600;line-height:1.35}
+.opts{display:flex;flex-direction:column;gap:var(--space-2)}
+.opt{display:flex;align-items:center;gap:var(--space-3);text-align:left;padding:13px 16px;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface);font-size:var(--text-base);transition:all var(--transition)}
+.opt:hover:not(:disabled){border-color:var(--primary);background:var(--primary-soft)}
+.opt .key{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--offset);font-size:var(--text-xs);font-weight:700;color:var(--muted);flex:none}
+.opt:disabled{cursor:default}
+.opt.correct{border-color:#a9cd96;background:var(--success-soft)}
+.opt.correct .key{background:var(--success);color:#fff}
+.opt.wrong{border-color:#e7bcc3;background:var(--error-soft)}
+.opt.wrong .key{background:var(--error);color:#fff}
+.opt.dim{opacity:0.55}
+.explain{display:none;gap:var(--space-3);padding:var(--space-4);border-radius:var(--radius-md);font-size:var(--text-sm);line-height:1.55;background:var(--gold-soft);border:1px solid #ecd9a8;color:#5f4a12}
+.explain.show{display:flex}
+.explain strong{color:var(--gold)}
+.explain svg{flex:none;margin-top:2px}
+
+/* reading */
+.reading{display:flex;flex-direction:column;gap:var(--space-4)}
+.read-card{padding:clamp(var(--space-5),3vw,var(--space-8));background:linear-gradient(170deg,var(--surface),var(--surface-2));border:1px solid var(--border);border-radius:var(--radius-xl);box-shadow:var(--shadow-sm)}
+.read-card h3{font-size:var(--text-lg);margin-bottom:var(--space-3)}
+.read-text p{font-size:var(--text-base);line-height:1.85;color:#2f261d;max-width:68ch}
+.read-text p + p{margin-top:var(--space-3)}
+.gloss{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-4);padding-top:var(--space-4);border-top:1px dashed var(--border-strong)}
+.gloss .g{font-size:var(--text-xs);background:var(--teal-soft);color:#0b4a45;padding:4px 9px;border-radius:999px}
+.gloss .g b{font-weight:700}
+.read-tools{display:flex;gap:var(--space-2);align-items:center;margin-top:var(--space-4);flex-wrap:wrap}
+.subhead{font-family:var(--font-display);font-size:var(--text-base);font-weight:600;margin-bottom:var(--space-2);display:flex;align-items:center;gap:var(--space-2)}
+.subhead span{font-size:var(--text-xs);color:var(--faint);font-weight:600;letter-spacing:0.08em;text-transform:uppercase}
+.read-q{border:1px solid var(--border);border-radius:var(--radius-lg);padding:var(--space-4) var(--space-5);background:var(--surface)}
+.read-q .qtext{font-size:var(--text-base);font-family:var(--font-body);font-weight:600;margin-bottom:var(--space-3)}
+
+/* footer nav */
+.footer-nav{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);margin-top:var(--space-8);padding-top:var(--space-5);border-top:1px solid var(--border);flex-wrap:wrap}
+.footer-nav .right{display:flex;gap:var(--space-2);align-items:center;margin-left:auto}
+.tally{font-size:var(--text-sm);color:var(--muted)}
+.tally b{color:var(--text)}
+
+/* done */
+.done-wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:var(--space-5);padding:clamp(var(--space-8),8vw,var(--space-16)) var(--space-4)}
+.ring{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(var(--primary) calc(var(--p,0)*1%), var(--offset) 0)}
+.ring::after{content:"";position:absolute;inset:12px;border-radius:50%;background:var(--bg)}
+.ring .val{position:relative;z-index:1;font-family:var(--font-display);font-size:var(--text-xl);font-weight:700}
+.done-wrap h1{font-size:var(--text-2xl)}
+.done-wrap .sub{color:var(--muted);max-width:48ch}
+.done-stats{display:flex;gap:var(--space-3);flex-wrap:wrap;justify-content:center}
+.done-actions{display:flex;gap:var(--space-3);flex-wrap:wrap;justify-content:center}
+.bigstars{display:flex;gap:6px}
+.bigstars span{display:inline-flex}
+.bigstars svg{width:30px;height:30px}
+
+/* exam */
+.exam-banner{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);padding:var(--space-5) var(--space-6);border-radius:var(--radius-xl);border:1px solid #e6d3ae;background:linear-gradient(150deg,var(--gold-soft),#fdf6e6);flex-wrap:wrap;margin-top:var(--space-6)}
+.exam-banner h3{font-size:var(--text-lg)}
+.exam-banner p{font-size:var(--text-sm);color:var(--muted);max-width:52ch;margin-top:2px}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#2a211a;color:#fff8f0;padding:10px 18px;border-radius:999px;font-size:var(--text-sm);font-weight:600;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all 240ms cubic-bezier(0.16,1,0.3,1);z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* confetti */
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:70;overflow:hidden}
+.confetti i{position:absolute;width:9px;height:14px;top:-20px;border-radius:2px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg);opacity:0.9}}
+
+.foot{border-top:1px solid var(--border);margin-top:var(--space-16);padding-block:var(--space-8)}
+.foot-inner{display:flex;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap;align-items:center;font-size:var(--text-xs);color:var(--faint)}
+.foot-inner p{max-width:60ch}
+
+@media (max-width:720px){
+  .stats-row{grid-template-columns:repeat(2,1fr)}
+  .brand-sub{display:none}
+  .hero-deco{display:none}
+  .lesson-title{flex-direction:column}
+  .sentence{min-width:100%}
+  .footer-nav .right{width:100%;justify-content:space-between}
+  .footer-nav{gap:var(--space-4)}
+}
+@media (max-width:420px){
+  .stat{padding:5px 8px;font-size:var(--text-xs)}
+  .face .word{font-size:var(--text-xl)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important;scroll-behavior:auto !important}
+}
+
+/* clickable words with Bosnian gloss */
+.gl{position:relative;display:inline;font:inherit;color:var(--primary);background:none;border:0;padding:0;margin:0;border-bottom:1.5px dashed color-mix(in srgb, var(--primary) 55%, transparent);cursor:help;text-align:inherit;border-radius:2px}
+.gl:hover,.gl:focus-visible{background:var(--primary-soft)}
+.gl::after{content:attr(data-bs);position:absolute;left:50%;bottom:calc(100% + 7px);transform:translateX(-50%) translateY(3px);width:max-content;max-width:min(210px,60vw);background:var(--text);color:#fffdf8;font-family:var(--font-body);font-size:var(--text-xs);font-weight:500;line-height:1.35;letter-spacing:0;padding:6px 10px;border-radius:var(--radius-md);text-align:center;white-space:normal;box-shadow:var(--shadow-md);opacity:0;visibility:hidden;transition:opacity var(--transition),transform var(--transition);z-index:9;pointer-events:none}
+.gl::before{content:"";position:absolute;left:50%;bottom:calc(100% + 2px);transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--text);opacity:0;visibility:hidden;transition:opacity var(--transition);z-index:9;pointer-events:none}
+.gl:hover::after,.gl:focus-visible::after,.gl.open::after{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.gl:hover::before,.gl:focus-visible::before,.gl.open::before{opacity:1;visibility:visible}
+.gl-hint{display:inline-flex;align-items:center;gap:6px;font-size:var(--text-xs);color:var(--faint)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <button class="brand" id="brandBtn" aria-label="Na početak">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff6ec" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="9" r="3.4" fill="#fff6ec" stroke="none"/><path d="M12 2.6v1.8M12 13.6v1.4M4.9 9h1.8M17.3 9h1.8M6.9 3.9l1.3 1.3M15.8 12.8l1.3 1.3M17.1 3.9l-1.3 1.3M8.2 12.8l-1.3 1.3"/><path d="M3 20h18" stroke-width="2"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Engleski u 18 dana</span>
+        <span class="brand-sub">Od početka do sigurnosti</span>
+      </span>
+    </button>
+    <div class="stats">
+      <div class="stat" title="Niz dana"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2.6 3.2 5 5.3 5 9a5 5 0 0 1-10 0c0-2 1-3.6 2-4.7 0 1.6.6 2.7 1.6 2.7 1.1 0 1.6-1 1.6-2.1 0-1.9-1-2.9-.2-4.9Z"/></svg><span id="statStreak">0</span></div>
+      <div class="stat gold" title="Bodovi iskustva"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg><span id="statXp">0</span></div>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1"></main>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p>Engleski u 18 dana · 18 lekcija po 30 minuta, od sadašnjosti do budućnosti.</p>
+    <button class="btn-link" id="resetBtn">Resetuj moj napredak</button>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const LESSONS = [
+{
+  day: 1,
+  title: "Prvi koraci: glagol to be",
+  desc: "Najvažniji engleski glagol i prve rečenice o sebi.",
+  tag: "Glagol to be",
+  vocab: [
+    { en: "hello", bs: "zdravo", pos: "uzvik", ex: "Hello, my name is Ana.", exBs: "Zdravo, moje ime je Ana." },
+    { en: "name", bs: "ime", pos: "imenica", ex: "My name is Mark.", exBs: "Moje ime je Mark." },
+    { en: "friend", bs: "prijatelj", pos: "imenica", ex: "She is my friend.", exBs: "Ona je moja prijateljica." },
+    { en: "teacher", bs: "nastavnik", pos: "imenica", ex: "He is a teacher.", exBs: "On je nastavnik." },
+    { en: "student", bs: "učenik, student", pos: "imenica", ex: "I am a student.", exBs: "Ja sam učenik." },
+    { en: "from", bs: "iz", pos: "prijedlog", ex: "I am from Bosnia.", exBs: "Ja sam iz Bosne." },
+    { en: "city", bs: "grad", pos: "imenica", ex: "Sarajevo is a big city.", exBs: "Sarajevo je velik grad." },
+    { en: "happy", bs: "sretan", pos: "pridjev", ex: "We are happy today.", exBs: "Danas smo sretni." }
+  ],
+  grammar: {
+    title: "Glagol to be: am, is, are",
+    lead: "To be je najvažniji engleski glagol. Znači «biti», a u sadašnjem vremenu ima tri oblika: am, is i are.",
+    rule: "I <strong>am</strong> · you <strong>are</strong> · he / she / it <strong>is</strong> · we <strong>are</strong> · they <strong>are</strong>. Kratki oblici: I'm, you're, he's, she's, it's, we're, they're.",
+    table: { head: ["Zamjenica", "Glagol", "Kratki oblik", "Primjer"], rows: [["I", "am", "I'm", "I'm from Bosnia."], ["you", "are", "you're", "You're my friend."], ["he", "is", "he's", "He's a teacher."], ["she", "is", "she's", "She's happy."], ["it", "is", "it's", "It's a city."], ["we", "are", "we're", "We're students."], ["they", "are", "they're", "They're here."]] },
+    bullets: [
+      "Uz <strong>I</strong> ide samo <strong>am</strong>. Nikad «I is» ili «I are».",
+      "Uz <strong>he, she, it</strong> ide <strong>is</strong>; uz <strong>you, we, they</strong> ide <strong>are</strong>.",
+      "Kratki oblik je pravilo u govoru: «I am» postaje «I'm», «she is» postaje «she's»."
+    ],
+    examples: [
+      { en: "I am a student.", bs: "Ja sam učenik." },
+      { en: "She is from Sarajevo.", bs: "Ona je iz Sarajeva." },
+      { en: "We are happy.", bs: "Mi smo sretni." }
+    ]
+  },
+  blanks: [
+    { pre: "I ", ans: "am", post: " from Bosnia.", hint: "to be", bs: "Ja sam iz Bosne." },
+    { pre: "She ", ans: "is", post: " my friend.", hint: "to be", bs: "Ona je moja prijateljica." },
+    { pre: "We ", ans: "are", post: " students.", hint: "to be", bs: "Mi smo učenici." },
+    { pre: "He ", ans: "is", post: " a teacher.", hint: "to be", bs: "On je nastavnik." },
+    { pre: "You ", ans: "are", post: " happy today.", hint: "to be", bs: "Ti si danas sretan." },
+    { pre: "They ", ans: "are", post: " from Mostar.", hint: "to be", bs: "Oni su iz Mostara." }
+  ],
+  quiz: [
+    { q: "Koji oblik glagola to be ide uz «I»?", opts: ["am", "is", "are", "be"], a: 0, why: "Uz «I» uvijek ide «am»: I am, ili kratko I'm." },
+    { q: "Kako se kaže «Ona je nastavnica»?", opts: ["She are a teacher.", "She is a teacher.", "She am a teacher.", "She be a teacher."], a: 1, why: "Uz «she» ide «is»: She is a teacher." },
+    { q: "Koji je kratki oblik za «we are»?", opts: ["we're", "we's", "we'am", "we is"], a: 0, why: "Kratki oblik se pravi od zadnjeg slova i apostrofa: we are → we're." },
+    { q: "Uz «they» ide…", opts: ["is", "am", "are", "be"], a: 2, why: "Množina ide sa «are»: they are, we are, you are." },
+    { q: "Koja je rečenica tačna?", opts: ["I is happy.", "I am happy.", "I are happy.", "I be happy."], a: 1, why: "Samo «I am» je ispravno. Ostali oblici ne idu uz «I»." }
+  ],
+  reading: {
+    title: "Ana from Sarajevo",
+    text: [
+      "Ana is a student from Sarajevo. She is twenty years old. Her [[family|porodica]] is small: her mother, her father and her [[brother|brat]].",
+      "Her brother is a [[teacher|nastavnik]] of English. Ana is [[proud|ponosna]] of him. Their home is near the city centre, and it is always [[busy|živahno]]."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Odakle je Ana?", opts: ["Iz Mostara", "Iz Sarajeva", "Iz Tuzle", "Iz Banje Luke"], a: 1, why: "U tekstu piše: «Ana is a student from Sarajevo»." },
+      { q: "Koliko Ana ima godina?", opts: ["Dvadeset", "Dvadeset pet", "Osamnaest", "Trideset"], a: 0, why: "«She is twenty years old» znači da ima dvadeset godina." },
+      { q: "Šta radi Anin brat?", opts: ["On je student", "On je nastavnik engleskog", "On je doktor", "On je vozač"], a: 1, why: "«Her brother is a teacher of English» — njen brat je nastavnik engleskog." }
+    ],
+    blanks: [
+      { pre: "Ana is ", ans: "from", post: " Sarajevo.", hint: "iz", bs: "Ana je iz Sarajeva." },
+      { pre: "Her brother ", ans: "is", post: " a teacher.", hint: "to be", bs: "Njen brat je nastavnik." },
+      { pre: "They ", ans: "are", post: " happy.", hint: "to be", bs: "Oni su sretni." }
+    ]
+  }
+},
+{
+  day: 2,
+  title: "Moje, tvoje, njegovo",
+  desc: "Prisvojne zamjenice: my, your, his, her i ostale.",
+  tag: "Zamjenice · my, your",
+  vocab: [
+    { en: "mother", bs: "majka", pos: "imenica", ex: "My mother is a nurse.", exBs: "Moja majka je medicinska sestra." },
+    { en: "father", bs: "otac", pos: "imenica", ex: "His father works here.", exBs: "Njegov otac radi ovdje." },
+    { en: "sister", bs: "sestra", pos: "imenica", ex: "Her sister is ten.", exBs: "Njena sestra ima deset godina." },
+    { en: "brother", bs: "brat", pos: "imenica", ex: "Our brother is at school.", exBs: "Naš brat je u školi." },
+    { en: "family", bs: "porodica", pos: "imenica", ex: "My family is big.", exBs: "Moja porodica je velika." },
+    { en: "son", bs: "sin", pos: "imenica", ex: "Their son is a baby.", exBs: "Njihov sin je beba." },
+    { en: "daughter", bs: "kći", pos: "imenica", ex: "Her daughter is six.", exBs: "Njena kći ima šest godina." },
+    { en: "parents", bs: "roditelji", pos: "imenica", ex: "My parents live in Tuzla.", exBs: "Moji roditelji žive u Tuzli." }
+  ],
+  grammar: {
+    title: "Prisvojne zamjenice",
+    lead: "Prisvojna zamjenica kaže kome nešto pripada. U engleskom se ne mijenja po rodu ni po broju, samo po vlasniku.",
+    rule: "I → <strong>my</strong> · you → <strong>your</strong> · he → <strong>his</strong> · she → <strong>her</strong> · it → <strong>its</strong> · we → <strong>our</strong> · they → <strong>their</strong>.",
+    table: { head: ["Zamjenica", "Prisvojna", "Primjer"], rows: [["I", "my", "my mother"], ["you", "your", "your sister"], ["he", "his", "his father"], ["she", "her", "her son"], ["it", "its", "its name"], ["we", "our", "our family"], ["they", "their", "their daughter"]] },
+    bullets: [
+      "Engleska prisvojna zamjenica se <strong>ne mijenja</strong>: «my mother» i «my father» — uvijek <strong>my</strong>.",
+      "<strong>his</strong> koristimo za muškarca, <strong>her</strong> za ženu. Gledamo vlasnika, ne stvar.",
+      "Ispred imenice uvijek stoji prisvojna zamjenica, nikad član: «my car», ne «the my car»."
+    ],
+    examples: [
+      { en: "My mother is a nurse.", bs: "Moja majka je medicinska sestra." },
+      { en: "His sister is ten years old.", bs: "Njegova sestra ima deset godina." },
+      { en: "Their parents live in Tuzla.", bs: "Njihovi roditelji žive u Tuzli." }
+    ]
+  },
+  blanks: [
+    { pre: "I have a sister. ", ans: "My", post: " sister is ten.", hint: "I → ?", bs: "Imam sestru. Moja sestra ima deset godina." },
+    { pre: "He loves ", ans: "his", post: " family.", hint: "he → ?", bs: "On voli svoju porodicu." },
+    { pre: "She calls ", ans: "her", post: " mother every day.", hint: "she → ?", bs: "Ona zove svoju majku svaki dan." },
+    { pre: "We visit ", ans: "our", post: " parents on Sundays.", hint: "we → ?", bs: "Mi posjećujemo svoje roditelje nedjeljom." },
+    { pre: "They love ", ans: "their", post: " son.", hint: "they → ?", bs: "Oni vole svog sina." },
+    { pre: "Do you know ", ans: "your", post: " neighbours?", hint: "you → ?", bs: "Poznaješ li svoje susjede?" }
+  ],
+  quiz: [
+    { q: "Koja zamjenica ide uz «she»?", opts: ["his", "her", "their", "our"], a: 1, why: "Za ženskog vlasnika koristimo «her»: her mother." },
+    { q: "Kako se kaže «njihova kuća»?", opts: ["her house", "his house", "their house", "our house"], a: 2, why: "«They» → «their»: their house." },
+    { q: "Koja je rečenica tačna?", opts: ["My parents is old.", "My parents are old.", "My parents am old.", "My parents be old."], a: 1, why: "«Parents» je množina, zato ide «are»." },
+    { q: "«Its name is Rex» — na šta se odnosi «its»?", opts: ["Na osobu", "Na životinju ili stvar", "Na grupu ljudi", "Na govornika"], a: 1, why: "«Its» koristimo za životinje i stvari, nikad za ljude." },
+    { q: "Šta je ispravno?", opts: ["the my car", "my the car", "my car", "car my"], a: 2, why: "Prisvojna zamjenica zamjenjuje član: samo «my car»." }
+  ],
+  reading: {
+    title: "Mark and his family",
+    text: [
+      "Mark is from Tuzla. His [[family|porodica]] is big. He has two sisters and one brother. His [[parents|roditelji]] are teachers.",
+      "His sister Ana has a small son. [[Her|njen]] son is two years old. Mark likes his [[nephew|nećak]] very much. On Sundays, all of them visit [[their|njihova]] grandmother."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Odakle je Mark?", opts: ["Iz Tuzle", "Iz Sarajeva", "Iz Zenice", "Iz Bihaća"], a: 0, why: "Prva rečenica: «Mark is from Tuzla»." },
+      { q: "Koliko Mark ima sestara?", opts: ["Jednu", "Dvije", "Tri", "Nijednu"], a: 1, why: "«He has two sisters and one brother» — dvije sestre i jednog brata." },
+      { q: "Šta rade Markovi roditelji?", opts: ["Oni su doktori", "Oni su nastavnici", "Oni su vozači", "Oni su u penziji"], a: 1, why: "«His parents are teachers» — njegovi roditelji su nastavnici." }
+    ],
+    blanks: [
+      { pre: "Mark loves ", ans: "his", post: " family.", hint: "he → ?", bs: "Mark voli svoju porodicu." },
+      { pre: "Ana calls ", ans: "her", post: " son.", hint: "she → ?", bs: "Ana zove svog sina." },
+      { pre: "They visit ", ans: "their", post: " grandmother.", hint: "they → ?", bs: "Oni posjećuju svoju baku." }
+    ]
+  }
+},
+{
+  day: 3,
+  title: "Jedan, neki, taj: a, an, the",
+  desc: "Kako se koriste članovi a, an, the i kako se pravi množina.",
+  tag: "Članovi · množina",
+  vocab: [
+    { en: "book", bs: "knjiga", pos: "imenica", ex: "This is a book.", exBs: "Ovo je knjiga." },
+    { en: "apple", bs: "jabuka", pos: "imenica", ex: "I eat an apple every day.", exBs: "Jedem jabuku svaki dan." },
+    { en: "egg", bs: "jaje", pos: "imenica", ex: "She wants an egg.", exBs: "Ona želi jaje." },
+    { en: "house", bs: "kuća", pos: "imenica", ex: "They have a big house.", exBs: "Oni imaju veliku kuću." },
+    { en: "car", bs: "auto", pos: "imenica", ex: "My car is old.", exBs: "Moj auto je star." },
+    { en: "child", bs: "dijete", pos: "imenica", ex: "The child is happy.", exBs: "Dijete je sretno." },
+    { en: "man", bs: "čovjek, muškarac", pos: "imenica", ex: "The man is a doctor.", exBs: "Čovjek je doktor." },
+    { en: "woman", bs: "žena", pos: "imenica", ex: "The woman is my teacher.", exBs: "Žena je moja nastavnica." }
+  ],
+  grammar: {
+    title: "Članovi i množina",
+    lead: "Engleski gotovo uvijek traži član ispred imenice u jednini. «A» i «an» znače «jedan, neki», a «the» znači «taj, poznati».",
+    rule: "<strong>a</strong> ispred suglasnika (a book) · <strong>an</strong> ispred samoglasnika a, e, i, o, u (an apple, an egg) · <strong>the</strong> za nešto poznato (the sun, the man).",
+    table: { head: ["Jednina", "Množina", "Pravilo"], rows: [["a book", "books", "dodaj -s"], ["a car", "cars", "dodaj -s"], ["a box", "boxes", "dodaj -es"], ["a city", "cities", "y → ies"], ["a child", "children", "nepravilno"], ["a man", "men", "nepravilno"], ["a woman", "women", "nepravilno"]] },
+    bullets: [
+      "Biraj <strong>a</strong> ili <strong>an</strong> po <strong>glasu</strong>, ne po slovu: «an hour» jer se h ne čuje.",
+      "Množina obično dobija <strong>-s</strong>: book → books. Ne treba joj član: «books», ne «a books».",
+      "Nepravilne množine se uče napamet: child → children, man → men, woman → women."
+    ],
+    examples: [
+      { en: "I have a book and an apple.", bs: "Imam knjigu i jabuku." },
+      { en: "The children are at school.", bs: "Djeca su u školi." },
+      { en: "She has two cars.", bs: "Ona ima dva auta." }
+    ]
+  },
+  blanks: [
+    { pre: "I have ", ans: "an", post: " apple in my bag.", hint: "a / an", bs: "Imam jabuku u torbi." },
+    { pre: "She is ", ans: "a", post: " teacher.", hint: "a / an", bs: "Ona je nastavnica." },
+    { pre: "There are three ", ans: "children", post: " in the park.", hint: "child", bs: "U parku je troje djece." },
+    { pre: "He has two ", ans: "cars", post: " and a bike.", hint: "car", bs: "On ima dva auta i bicikl." },
+    { pre: "I need ", ans: "an", post: " egg for the cake.", hint: "a / an", bs: "Treba mi jaje za kolač." },
+    { pre: "The ", ans: "women", post: " are doctors.", hint: "woman", bs: "Žene su doktori." }
+  ],
+  quiz: [
+    { q: "Šta ide ispred «apple»?", opts: ["a", "an", "the a", "ništa"], a: 1, why: "«Apple» počinje samoglasnikom, zato ide «an»: an apple." },
+    { q: "Koja je množina od «city»?", opts: ["citys", "cities", "cityes", "city"], a: 1, why: "Kad imenica završava na suglasnik + y, y prelazi u ies: city → cities." },
+    { q: "Koja je množina od «child»?", opts: ["childs", "childes", "children", "child"], a: 2, why: "«Child» je nepravilno: child → children." },
+    { q: "Kada koristimo «the»?", opts: ["Za svaku imenicu", "Za nešto što je poznato i određeno", "Samo za množinu", "Ispred glagola"], a: 1, why: "«The» znači «taj poznati»: the sun, the man in the car." },
+    { q: "Koja je rečenica tačna?", opts: ["I see a cars.", "I see a car.", "I see an car.", "I see the a car."], a: 1, why: "«A» ide samo uz jedninu, a ispred «car» stoji suglasnik." }
+  ],
+  reading: {
+    title: "A small house",
+    text: [
+      "This is a small house in a [[quiet|tih]] village. In the house there is a [[kitchen|kuhinja]], two bedrooms and one bathroom. The kitchen is not big, but it is [[warm|topao]] and clean.",
+      "A woman and two [[children|djeca]] live here. The woman is a teacher. The children have a dog and two [[cats|mačke]]. The dog is old, but the cats are young."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Gdje se nalazi kuća?", opts: ["U gradu", "U tihom selu", "Na planini", "Pored mora"], a: 1, why: "«a small house in a quiet village» — mala kuća u tihom selu." },
+      { q: "Koliko soba ima kuća?", opts: ["Jednu", "Dvije spavaće sobe i kuhinju", "Tri kuhinje", "Nijednu"], a: 1, why: "U tekstu piše: kuhinja, dvije spavaće sobe i kupatilo." },
+      { q: "Šta imaju djeca?", opts: ["Psa i dvije mačke", "Samo psa", "Tri mačke", "Nijednu životinju"], a: 0, why: "«The children have a dog and two cats» — pas i dvije mačke." }
+    ],
+    blanks: [
+      { pre: "This is ", ans: "a", post: " small house.", hint: "a / an", bs: "Ovo je mala kuća." },
+      { pre: "There are two ", ans: "cats", post: " in the house.", hint: "cat", bs: "U kući su dvije mačke." },
+      { pre: "The ", ans: "children", post: " have a dog.", hint: "child", bs: "Djeca imaju psa." }
+    ]
+  }
+},
+{
+  day: 4,
+  title: "Šta se nalazi u sobi",
+  desc: "There is i there are, plus prijedlozi za mjesto.",
+  tag: "There is / there are",
+  vocab: [
+    { en: "room", bs: "soba", pos: "imenica", ex: "My room is small.", exBs: "Moja soba je mala." },
+    { en: "kitchen", bs: "kuhinja", pos: "imenica", ex: "The kitchen is clean.", exBs: "Kuhinja je čista." },
+    { en: "garden", bs: "bašta", pos: "imenica", ex: "There is a garden behind the house.", exBs: "Iza kuće je bašta." },
+    { en: "window", bs: "prozor", pos: "imenica", ex: "The window is open.", exBs: "Prozor je otvoren." },
+    { en: "door", bs: "vrata", pos: "imenica", ex: "Close the door, please.", exBs: "Zatvori vrata, molim te." },
+    { en: "near", bs: "blizu", pos: "prijedlog", ex: "The shop is near my house.", exBs: "Prodavnica je blizu moje kuće." },
+    { en: "under", bs: "ispod", pos: "prijedlog", ex: "The cat is under the table.", exBs: "Mačka je ispod stola." },
+    { en: "behind", bs: "iza", pos: "prijedlog", ex: "The garden is behind the house.", exBs: "Bašta je iza kuće." }
+  ],
+  grammar: {
+    title: "There is i there are",
+    lead: "Kad kažemo da nešto postoji na nekom mjestu, engleski počinje sa «there is» ili «there are». To je kao bosansko «ima».",
+    rule: "<strong>There is</strong> + jednina (There is a table.) · <strong>There are</strong> + množina (There are two chairs.) · Odrično: there isn't / there aren't.",
+    table: { head: ["Engleski", "Bosanski", "Kada"], rows: [["There is a table.", "Ima sto.", "jedna stvar"], ["There are two chairs.", "Ima dvije stolice.", "više stvari"], ["There isn't a TV.", "Nema televizora.", "odrično, jednina"], ["There aren't any books.", "Nema knjiga.", "odrično, množina"], ["Is there a shop?", "Ima li prodavnica?", "pitanje, jednina"], ["Are there any eggs?", "Ima li jaja?", "pitanje, množina"]] },
+    bullets: [
+      "Gledaj imenicu <strong>iza</strong> glagola: jedna stvar → <strong>is</strong>, više stvari → <strong>are</strong>.",
+      "Prijedlozi mjesta: <strong>in</strong> (u), <strong>on</strong> (na), <strong>under</strong> (ispod), <strong>near</strong> (blizu), <strong>behind</strong> (iza), <strong>next to</strong> (pored).",
+      "«There is» se često skraćuje u govoru: «there's a table»."
+    ],
+    examples: [
+      { en: "There is a book on the table.", bs: "Na stolu je knjiga." },
+      { en: "There are two windows in my room.", bs: "U mojoj sobi su dva prozora." },
+      { en: "The cat is under the chair.", bs: "Mačka je ispod stolice." }
+    ]
+  },
+  blanks: [
+    { pre: "There ", ans: "is", post: " a book on the table.", hint: "is / are", bs: "Na stolu je knjiga." },
+    { pre: "There ", ans: "are", post: " two chairs in the kitchen.", hint: "is / are", bs: "U kuhinji su dvije stolice." },
+    { pre: "The cat is ", ans: "under", post: " the table.", hint: "ispod", bs: "Mačka je ispod stola." },
+    { pre: "There ", ans: "is", post: " a garden behind the house.", hint: "is / are", bs: "Iza kuće je bašta." },
+    { pre: "There ", ans: "are", post: " three windows in my room.", hint: "is / are", bs: "U mojoj sobi su tri prozora." },
+    { pre: "The shop is ", ans: "near", post: " my house.", hint: "blizu", bs: "Prodavnica je blizu moje kuće." }
+  ],
+  quiz: [
+    { q: "Šta ide u rečenicu «___ a table in the room»?", opts: ["There is", "There are", "There have", "It is"], a: 0, why: "«A table» je jednina, zato «there is»." },
+    { q: "Šta ide u rečenicu «___ two cats in the garden»?", opts: ["There is", "There are", "There be", "It are"], a: 1, why: "«Two cats» je množina, zato «there are»." },
+    { q: "Šta znači «under»?", opts: ["na", "ispod", "iza", "pored"], a: 1, why: "«Under» znači ispod: under the table — ispod stola." },
+    { q: "Kako se kaže «U sobi nema televizora»?", opts: ["There isn't a TV in the room.", "There aren't a TV in the room.", "There not is a TV in the room.", "There no TV in the room."], a: 0, why: "Odrični oblik jednine je «there isn't»." },
+    { q: "Koja je rečenica tačna?", opts: ["The cat is on the table.", "The cat are on the table.", "The cat is in the table on.", "The cat on the table is."], a: 0, why: "Red riječi: stvar + is + prijedlog + mjesto." }
+  ],
+  reading: {
+    title: "My flat",
+    text: [
+      "My flat is small but [[comfortable|udoban]]. There is one bedroom, a kitchen and a [[living room|dnevna soba]]. There are two [[windows|prozora]] in the bedroom, so it is very light.",
+      "In the kitchen there is a table and there are four chairs. My cat sleeps [[under|ispod]] the table. There is a small [[balcony|balkon]] behind the kitchen, and there are many flowers on it."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Koliko spavaćih soba ima stan?", opts: ["Jednu", "Dvije", "Tri", "Nijednu"], a: 0, why: "«There is one bedroom» — jedna spavaća soba." },
+      { q: "Gdje spava mačka?", opts: ["Na krevetu", "Ispod stola", "Na balkonu", "U kupatilu"], a: 1, why: "«My cat sleeps under the table» — mačka spava ispod stola." },
+      { q: "Šta se nalazi na balkonu?", opts: ["Stolice", "Puno cvijeća", "Prozori", "Knjige"], a: 1, why: "«there are many flowers on it» — na njemu je puno cvijeća." }
+    ],
+    blanks: [
+      { pre: "There ", ans: "is", post: " one bedroom in my flat.", hint: "is / are", bs: "U mom stanu je jedna spavaća soba." },
+      { pre: "There ", ans: "are", post: " four chairs in the kitchen.", hint: "is / are", bs: "U kuhinji su četiri stolice." },
+      { pre: "The flowers are ", ans: "on", post: " the balcony.", hint: "na", bs: "Cvijeće je na balkonu." }
+    ]
+  }
+},
+{
+  day: 5,
+  title: "Svaki dan: present simple",
+  desc: "Radnje koje se ponavljaju, uz I, you, we i they.",
+  tag: "Present simple · I/you/we/they",
+  vocab: [
+    { en: "work", bs: "raditi", pos: "glagol", ex: "I work in a bank.", exBs: "Radim u banci." },
+    { en: "live", bs: "živjeti", pos: "glagol", ex: "We live in Sarajevo.", exBs: "Živimo u Sarajevu." },
+    { en: "like", bs: "voljeti", pos: "glagol", ex: "They like coffee.", exBs: "Oni vole kafu." },
+    { en: "play", bs: "igrati", pos: "glagol", ex: "We play football on Sundays.", exBs: "Igramo fudbal nedjeljom." },
+    { en: "study", bs: "učiti", pos: "glagol", ex: "I study English every day.", exBs: "Učim engleski svaki dan." },
+    { en: "every day", bs: "svaki dan", pos: "prilog", ex: "She reads every day.", exBs: "Ona čita svaki dan." },
+    { en: "usually", bs: "obično", pos: "prilog", ex: "We usually eat at home.", exBs: "Obično jedemo kod kuće." },
+    { en: "often", bs: "često", pos: "prilog", ex: "They often visit us.", exBs: "Oni nas često posjećuju." }
+  ],
+  grammar: {
+    title: "Present simple za navike",
+    lead: "Present simple govori o stvarima koje radimo redovno: svaki dan, obično, često. Uz I, you, we i they glagol ostaje u osnovnom obliku.",
+    rule: "I <strong>work</strong> · you <strong>work</strong> · we <strong>work</strong> · they <strong>work</strong>. Nema nastavka, glagol je isti za sve.",
+    table: { head: ["Zamjenica", "Glagol", "Primjer"], rows: [["I", "work", "I work here."], ["you", "work", "You work a lot."], ["we", "live", "We live in Tuzla."], ["they", "play", "They play tennis."], ["he", "works", "He works here."], ["she", "works", "She works here."]] },
+    bullets: [
+      "Uz <strong>I, you, we, they</strong> glagol nema nastavak: «they play», ne «they plays».",
+      "Present simple koristimo za <strong>naviku</strong>: every day, usually, often, sometimes, never.",
+      "Red riječi: <strong>ko + glagol + ostalo</strong>. «I work in a bank», ne «I in a bank work»."
+    ],
+    examples: [
+      { en: "I work in a bank.", bs: "Radim u banci." },
+      { en: "We live in Sarajevo.", bs: "Živimo u Sarajevu." },
+      { en: "They play football every Sunday.", bs: "Oni igraju fudbal svake nedjelje." }
+    ]
+  },
+  blanks: [
+    { pre: "I ", ans: "work", post: " in a bank.", hint: "work", bs: "Radim u banci." },
+    { pre: "We ", ans: "live", post: " in Sarajevo.", hint: "live", bs: "Živimo u Sarajevu." },
+    { pre: "They ", ans: "play", post: " football on Sundays.", hint: "play", bs: "Oni igraju fudbal nedjeljom." },
+    { pre: "You ", ans: "study", post: " English every day.", hint: "study", bs: "Ti učiš engleski svaki dan." },
+    { pre: "We usually ", ans: "eat", post: " at home.", hint: "eat", bs: "Obično jedemo kod kuće." },
+    { pre: "I ", ans: "like", post: " coffee in the morning.", hint: "like", bs: "Volim kafu ujutro." }
+  ],
+  quiz: [
+    { q: "Koja je rečenica tačna?", opts: ["They plays tennis.", "They play tennis.", "They playes tennis.", "They is play tennis."], a: 1, why: "Uz «they» glagol nema nastavak: they play." },
+    { q: "Kada koristimo present simple?", opts: ["Za radnju koja se dešava sada", "Za naviku i redovne radnje", "Samo za prošlost", "Za budućnost"], a: 1, why: "Present simple opisuje navike: every day, usually, often." },
+    { q: "Šta znači «usually»?", opts: ["nikad", "obično", "uvijek", "ponekad"], a: 1, why: "«Usually» znači obično." },
+    { q: "Koja riječ ide u rečenicu «We ___ in Mostar»?", opts: ["lives", "live", "living", "is live"], a: 1, why: "Uz «we» ide osnovni oblik: we live." },
+    { q: "Gdje stoji prilog «often» u rečenici «They visit us»?", opts: ["They often visit us.", "They visit often us.", "Often they us visit.", "They visit us often not."], a: 0, why: "Prilog često ide ispred glavnog glagola: they often visit us." }
+  ],
+  reading: {
+    title: "A normal day",
+    text: [
+      "I live in a small town near Sarajevo. I work in a [[shop|prodavnica]] in the centre. I usually start at eight and [[finish|završim]] at four.",
+      "After work, I [[often|često]] walk in the park with my friend. We talk about our day and we [[laugh|smijemo se]] a lot. In the evening, I study English for thirty minutes."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Gdje radi osoba iz teksta?", opts: ["U banci", "U prodavnici u centru", "U školi", "Kod kuće"], a: 1, why: "«I work in a shop in the centre» — u prodavnici u centru." },
+      { q: "Kada počinje posao?", opts: ["U sedam", "U osam", "U devet", "U četiri"], a: 1, why: "«I usually start at eight» — obično počinje u osam." },
+      { q: "Šta radi uvečer?", opts: ["Gleda televiziju", "Uči engleski", "Ide u šetnju", "Radi"], a: 1, why: "«In the evening, I study English for thirty minutes»." }
+    ],
+    blanks: [
+      { pre: "I ", ans: "live", post: " in a small town.", hint: "live", bs: "Živim u malom gradu." },
+      { pre: "We ", ans: "walk", post: " in the park.", hint: "walk", bs: "Šetamo parkom." },
+      { pre: "They ", ans: "talk", post: " about their day.", hint: "talk", bs: "Oni razgovaraju o svom danu." }
+    ]
+  }
+},
+{
+  day: 6,
+  title: "On, ona, ono: glagol dobija -s",
+  desc: "Treće lice jednine i nastavak -s u present simpleu.",
+  tag: "Present simple · he/she/it",
+  vocab: [
+    { en: "cook", bs: "kuhati", pos: "glagol", ex: "My father cooks very well.", exBs: "Moj otac kuha vrlo dobro." },
+    { en: "teach", bs: "predavati", pos: "glagol", ex: "She teaches English.", exBs: "Ona predaje engleski." },
+    { en: "drive", bs: "voziti", pos: "glagol", ex: "He drives a bus.", exBs: "On vozi autobus." },
+    { en: "watch", bs: "gledati", pos: "glagol", ex: "She watches TV in the evening.", exBs: "Ona gleda televiziju uvečer." },
+    { en: "finish", bs: "završiti", pos: "glagol", ex: "He finishes work at five.", exBs: "On završava posao u pet." },
+    { en: "go", bs: "ići", pos: "glagol", ex: "She goes to school by bus.", exBs: "Ona ide u školu autobusom." },
+    { en: "do", bs: "raditi", pos: "glagol", ex: "He does his homework.", exBs: "On radi svoju zadaću." },
+    { en: "have", bs: "imati", pos: "glagol", ex: "She has two brothers.", exBs: "Ona ima dva brata." }
+  ],
+  grammar: {
+    title: "Nastavak -s za he, she, it",
+    lead: "Kad govorimo o jednom čovjeku ili stvari (he, she, it), glagol u present simpleu dobija nastavak -s.",
+    rule: "he / she / it + glagol + <strong>-s</strong>: he work<strong>s</strong>, she play<strong>s</strong>. Izuzetak: have → <strong>has</strong>, do → <strong>does</strong>, go → <strong>goes</strong>.",
+    table: { head: ["Osnovni oblik", "he / she / it", "Pravilo"], rows: [["work", "works", "dodaj -s"], ["play", "plays", "dodaj -s"], ["watch", "watches", "dodaj -es"], ["finish", "finishes", "dodaj -es"], ["study", "studies", "y → ies"], ["go", "goes", "dodaj -es"], ["have", "has", "nepravilno"]] },
+    bullets: [
+      "Nastavak <strong>-es</strong> ide kad glagol završava na <strong>-ch, -sh, -s, -x, -o</strong>: watch → watches, go → goes.",
+      "Kad glagol završava na suglasnik + <strong>y</strong>, y prelazi u <strong>ies</strong>: study → studies, carry → carries.",
+      "<strong>Have</strong> i <strong>do</strong> su nepravilni: he has, she does. Nikad «he haves»."
+    ],
+    examples: [
+      { en: "She teaches English.", bs: "Ona predaje engleski." },
+      { en: "He goes to work by bus.", bs: "On ide na posao autobusom." },
+      { en: "My sister studies medicine.", bs: "Moja sestra studira medicinu." }
+    ]
+  },
+  blanks: [
+    { pre: "She ", ans: "works", post: " in a school.", hint: "work", bs: "Ona radi u školi." },
+    { pre: "He ", ans: "watches", post: " TV every evening.", hint: "watch", bs: "On gleda televiziju svako veče." },
+    { pre: "My mother ", ans: "cooks", post: " very well.", hint: "cook", bs: "Moja majka kuha vrlo dobro." },
+    { pre: "She ", ans: "goes", post: " to school by bus.", hint: "go", bs: "Ona ide u školu autobusom." },
+    { pre: "He ", ans: "has", post: " two brothers.", hint: "have", bs: "On ima dva brata." },
+    { pre: "My sister ", ans: "studies", post: " medicine.", hint: "study", bs: "Moja sestra studira medicinu." }
+  ],
+  quiz: [
+    { q: "Koji je ispravan oblik za «he»?", opts: ["work", "works", "working", "is work"], a: 1, why: "Uz «he» glagol dobija -s: he works." },
+    { q: "Kako se kaže «ona gleda»?", opts: ["she watchs", "she watches", "she watch", "she watching"], a: 1, why: "Glagoli na -ch dobijaju -es: watch → watches." },
+    { q: "Koji je oblik glagola «have» za «she»?", opts: ["haves", "has", "have", "having"], a: 1, why: "«Have» je nepravilan: she has." },
+    { q: "Kako se piše «studies»? Zašto?", opts: ["Dodaje se -s", "Y prelazi u -ies", "Dodaje se -es", "Nema pravila"], a: 1, why: "Suglasnik + y → ies: study → studies." },
+    { q: "Koja je rečenica tačna?", opts: ["He go to work by car.", "He goes to work by car.", "He going to work by car.", "He is go to work by car."], a: 1, why: "«Go» dobija -es: he goes." }
+  ],
+  reading: {
+    title: "Mark's day",
+    text: [
+      "Mark [[works|radi]] in a hospital. He starts at seven in the morning. He [[drives|vozi]] to work because the hospital is far from his house.",
+      "At home, his wife cooks dinner and their son [[does|radi]] his homework. After dinner, Mark [[watches|gleda]] a film or reads a book. He [[goes|ide]] to bed at eleven."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Gdje Mark radi?", opts: ["U školi", "U bolnici", "U banci", "U prodavnici"], a: 1, why: "«Mark works in a hospital» — radi u bolnici." },
+      { q: "Kako ide na posao?", opts: ["Autobusom", "Autom", "Pješice", "Biciklom"], a: 1, why: "«He drives to work» — vozi se, ide autom." },
+      { q: "Šta radi poslije večere?", opts: ["Ide na posao", "Gleda film ili čita knjigu", "Kuha večeru", "Uči engleski"], a: 1, why: "«Mark watches a film or reads a book» poslije večere." }
+    ],
+    blanks: [
+      { pre: "Mark ", ans: "works", post: " in a hospital.", hint: "work", bs: "Mark radi u bolnici." },
+      { pre: "His wife ", ans: "cooks", post: " dinner.", hint: "cook", bs: "Njegova žena kuha večeru." },
+      { pre: "Their son ", ans: "does", post: " his homework.", hint: "do", bs: "Njihov sin radi zadaću." }
+    ]
+  }
+}
+];
+LESSONS.push(
+{
+  day: 7,
+  title: "Ne i pitanja: don't i do",
+  desc: "Kako se pravi odricanje i pitanje u sadašnjem vremenu.",
+  tag: "Present simple · don't/doesn't",
+  vocab: [
+    { en: "speak", bs: "govoriti", pos: "glagol", ex: "I don't speak German.", exBs: "Ne govorim njemački." },
+    { en: "understand", bs: "razumjeti", pos: "glagol", ex: "She doesn't understand English.", exBs: "Ona ne razumije engleski." },
+    { en: "need", bs: "trebati", pos: "glagol", ex: "Do you need help?", exBs: "Trebaš li pomoć?" },
+    { en: "want", bs: "željeti", pos: "glagol", ex: "He wants a new phone.", exBs: "On želi novi telefon." },
+    { en: "know", bs: "znati", pos: "glagol", ex: "I don't know his name.", exBs: "Ne znam njegovo ime." },
+    { en: "ask", bs: "pitati", pos: "glagol", ex: "She asks a lot of questions.", exBs: "Ona postavlja mnogo pitanja." },
+    { en: "answer", bs: "odgovoriti", pos: "glagol", ex: "Please answer the question.", exBs: "Molim te, odgovori na pitanje." },
+    { en: "because", bs: "zato što, jer", pos: "veznik", ex: "I study because I want a better job.", exBs: "Učim jer želim bolji posao." }
+  ],
+  grammar: {
+    title: "Odricanje i pitanje: do, don't, does, doesn't",
+    lead: "Za odricanje i pitanje u present simpleu engleski koristi pomoćni glagol do. Uz he, she i it on postaje does.",
+    rule: "I / you / we / they + <strong>don't</strong> + glagol · he / she / it + <strong>doesn't</strong> + glagol · Pitanje: <strong>Do</strong> / <strong>Does</strong> + ko + glagol?",
+    table: { head: ["Vrsta rečenice", "Primjer", "Pravilo"], rows: [["Potvrdno", "I work here.", "bez pomoćnog glagola"], ["Odrično", "I don't work here.", "don't + glagol"], ["Odrično", "She doesn't work here.", "doesn't + glagol bez -s"], ["Pitanje", "Do you work here?", "Do + ko + glagol"], ["Pitanje", "Does she work here?", "Does + ko + glagol"], ["Kratki odgovor", "Yes, she does. / No, she doesn't.", "samo do / does"]] },
+    bullets: [
+      "Poslije <strong>doesn't</strong> glagol <strong>nema -s</strong>: «she doesn't works» je pogrešno, pravilno je «she doesn't work».",
+      "U pitanju <strong>do</strong> ili <strong>does</strong> stoji na početku: «Do you speak English?»",
+      "Kratki odgovori koriste samo pomoćni glagol: «Yes, I do.» ili «No, he doesn't.», bez glavnog glagola."
+    ],
+    examples: [
+      { en: "I don't speak German.", bs: "Ne govorim njemački." },
+      { en: "She doesn't understand.", bs: "Ona ne razumije." },
+      { en: "Do you need help?", bs: "Trebaš li pomoć?" }
+    ]
+  },
+  blanks: [
+    { pre: "I ", ans: "don't", post: " speak French.", hint: "do + not", bs: "Ne govorim francuski." },
+    { pre: "She ", ans: "doesn't", post: " like coffee.", hint: "does + not", bs: "Ona ne voli kafu." },
+    { pre: "", ans: "Do", post: " you work here?", hint: "pomoćni glagol", bs: "Radiš li ovdje?" },
+    { pre: "", ans: "Does", post: " he live in Mostar?", hint: "pomoćni glagol", bs: "Živi li on u Mostaru?" },
+    { pre: "They ", ans: "don't", post: " understand the question.", hint: "do + not", bs: "Oni ne razumiju pitanje." },
+    { pre: "He ", ans: "doesn't", post: " know the answer.", hint: "does + not", bs: "On ne zna odgovor." }
+  ],
+  quiz: [
+    { q: "Koja je rečenica tačna?", opts: ["She doesn't works here.", "She doesn't work here.", "She don't work here.", "She not work here."], a: 1, why: "Poslije «doesn't» glagol nema -s: doesn't work." },
+    { q: "Kako se pravi pitanje od «You speak English»?", opts: ["You do speak English?", "Do you speak English?", "Does you speak English?", "Speak you English?"], a: 1, why: "Pitanje počinje pomoćnim glagolom «Do»." },
+    { q: "Šta ide uz «he» u odricanju?", opts: ["don't", "doesn't", "not", "no"], a: 1, why: "Uz he, she, it ide «doesn't»." },
+    { q: "Koji je tačan kratki odgovor na «Do they live here?»", opts: ["Yes, they live.", "Yes, they do.", "Yes, they are.", "Yes, do they."], a: 1, why: "Kratki odgovor koristi pomoćni glagol: Yes, they do." },
+    { q: "Koja rečenica je odrična?", opts: ["I need help.", "I don't need help.", "Do I need help?", "I need no help question."], a: 1, why: "Odricanje se pravi sa «don't» ispred glagola." }
+  ],
+  reading: {
+    title: "A new student",
+    text: [
+      "Amina is a new student in an English class. She [[understands|razumije]] a lot, but she doesn't [[speak|govori]] very fast. She [[asks|pita]] the teacher when she doesn't know a word.",
+      "The teacher says: «Don't [[worry|brini]]. You learn every day.» Amina [[wants|želi]] to find a job in a hotel, because she likes [[meeting|upoznavanje]] new people."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Šta Amina ne radi dobro?", opts: ["Ne razumije ništa", "Ne govori brzo", "Ne voli engleski", "Ne ide na časove"], a: 1, why: "«she doesn't speak very fast» — ne govori brzo." },
+      { q: "Šta radi kad ne zna riječ?", opts: ["Odlazi s časa", "Pita nastavnika", "Gleda telefon", "Piše domaći"], a: 1, why: "«She asks the teacher when she doesn't know a word»." },
+      { q: "Zašto želi posao u hotelu?", opts: ["Zbog plaće", "Jer voli upoznavati nove ljude", "Jer je blizu kuće", "Jer ne voli školu"], a: 1, why: "«because she likes meeting new people»." }
+    ],
+    blanks: [
+      { pre: "She ", ans: "doesn't", post: " speak very fast.", hint: "does + not", bs: "Ona ne govori vrlo brzo." },
+      { pre: "", ans: "Do", post: " you understand the question?", hint: "pomoćni glagol", bs: "Razumiješ li pitanje?" },
+      { pre: "I ", ans: "don't", post: " know that word.", hint: "do + not", bs: "Ne znam tu riječ." }
+    ]
+  }
+},
+{
+  day: 8,
+  title: "Imam, imaš, ima: have got",
+  desc: "Have got i has got, plus prisvojni 's.",
+  tag: "Have got · 's",
+  vocab: [
+    { en: "bag", bs: "torba", pos: "imenica", ex: "This is Ana's bag.", exBs: "Ovo je Anina torba." },
+    { en: "phone", bs: "telefon", pos: "imenica", ex: "I have got a new phone.", exBs: "Imam novi telefon." },
+    { en: "bike", bs: "bicikl", pos: "imenica", ex: "He has got a red bike.", exBs: "On ima crveni bicikl." },
+    { en: "laptop", bs: "prenosnik", pos: "imenica", ex: "She has got a small laptop.", exBs: "Ona ima mali prenosnik." },
+    { en: "pet", bs: "kućni ljubimac", pos: "imenica", ex: "We have got a pet.", exBs: "Imamo kućnog ljubimca." },
+    { en: "cousin", bs: "rođak, rođaka", pos: "imenica", ex: "My cousin lives in Bihać.", exBs: "Moj rođak živi u Bihaću." },
+    { en: "flat", bs: "stan", pos: "imenica", ex: "They have got a big flat.", exBs: "Oni imaju veliki stan." },
+    { en: "key", bs: "ključ", pos: "imenica", ex: "I haven't got my key.", exBs: "Nemam svoj ključ." }
+  ],
+  grammar: {
+    title: "Have got i has got",
+    lead: "Za posjedovanje u govoru Englezi često koriste «have got» i «has got». Znači isto kao «have» i «has», ali je češće u britanskom engleskom.",
+    rule: "I / you / we / they <strong>have got</strong> · he / she / it <strong>has got</strong> · Odrično: haven't got / hasn't got · Pitanje: Have you got…? / Has she got…?",
+    table: { head: ["Ko", "Potvrdno", "Kratko", "Odrično"], rows: [["I", "I have got", "I've got", "I haven't got"], ["you", "you have got", "you've got", "you haven't got"], ["he", "he has got", "he's got", "he hasn't got"], ["she", "she has got", "she's got", "she hasn't got"], ["we", "we have got", "we've got", "we haven't got"], ["they", "they have got", "they've got", "they haven't got"]] },
+    bullets: [
+      "Uz <strong>he, she, it</strong> ide <strong>has got</strong>, nikad «have got».",
+      "Prisvojni <strong>'s</strong> pokazuje kome nešto pripada: «Ana's bag» = Anina torba. Apostrof ide prije s.",
+      "Kod množine imenice apostrof ide <strong>poslije s</strong>: «my parents' house» = kuća mojih roditelja."
+    ],
+    examples: [
+      { en: "I've got a new phone.", bs: "Imam novi telefon." },
+      { en: "She has got two cats.", bs: "Ona ima dvije mačke." },
+      { en: "This is Mark's bike.", bs: "Ovo je Markov bicikl." }
+    ]
+  },
+  blanks: [
+    { pre: "She ", ans: "has", post: " got a new phone.", hint: "have / has", bs: "Ona ima novi telefon." },
+    { pre: "I ", ans: "have", post: " got two keys.", hint: "have / has", bs: "Imam dva ključa." },
+    { pre: "This is Ana", ans: "'s", post: " bag.", hint: "'s", bs: "Ovo je Anina torba." },
+    { pre: "They ", ans: "have", post: " got a big flat.", hint: "have / has", bs: "Oni imaju veliki stan." },
+    { pre: "He ", ans: "hasn't", post: " got a bike.", hint: "has + not", bs: "On nema bicikl." },
+    { pre: "My parents", ans: "'", post: " house is old.", hint: "apostrof", bs: "Kuća mojih roditelja je stara." }
+  ],
+  quiz: [
+    { q: "Šta ide uz «he»?", opts: ["have got", "has got", "haves got", "is got"], a: 1, why: "Uz he, she, it ide «has got»." },
+    { q: "Šta znači «Ana's bag»?", opts: ["Anina torba", "Ana ima torbu", "Torba i Ana", "Ana je torba"], a: 0, why: "Apostrof s pokazuje posjedovanje: Anina torba." },
+    { q: "Kako se piše «kuća mojih roditelja»?", opts: ["my parent's house", "my parents' house", "my parents house'", "my parents's house"], a: 1, why: "Kod množine apostrof ide poslije s: parents' house." },
+    { q: "Koji je kratki oblik za «she has got»?", opts: ["she's got", "she've got", "she'has got", "she got's"], a: 0, why: "«She has» se skraćuje u «she's», pa «she's got»." },
+    { q: "Koja je rečenica odrična?", opts: ["I have got a key.", "I haven't got a key.", "Have I got a key?", "I have a key not."], a: 1, why: "Odricanje je «haven't got»." }
+  ],
+  reading: {
+    title: "My things",
+    text: [
+      "My name is Emir. I've got a small [[flat|stan]] in the centre of Sarajevo. I haven't got a car, but I've got a [[bike|bicikl]]. I ride it every day.",
+      "My sister Lejla has got a big [[dog|pas]]. Her dog is very friendly. We've got a small [[balcony|balkon]] with many flowers. My [[favourite|omiljeni]] place is the [[kitchen|kuhinja]], because we cook together there."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Šta Emir nema?", opts: ["Bicikl", "Auto", "Stan", "Sestru"], a: 1, why: "«I haven't got a car» — nema auto." },
+      { q: "Šta ima Lejla?", opts: ["Malog psa", "Velikog psa", "Mačku", "Bicikl"], a: 1, why: "«Lejla has got a big dog» — ima velikog psa." },
+      { q: "Koje je Emirovo omiljeno mjesto?", opts: ["Balkon", "Kuhinja", "Dnevna soba", "Bašta"], a: 1, why: "«My favourite place is the kitchen» — kuhinja." }
+    ],
+    blanks: [
+      { pre: "I ", ans: "have", post: " got a small flat.", hint: "have / has", bs: "Imam mali stan." },
+      { pre: "My sister ", ans: "has", post: " got a big dog.", hint: "have / has", bs: "Moja sestra ima velikog psa." },
+      { pre: "This is Lejla", ans: "'s", post: " dog.", hint: "'s", bs: "Ovo je Lejlin pas." }
+    ]
+  }
+},
+{
+  day: 9,
+  title: "Koliko čega: some, any, much, many",
+  desc: "Nebrojive i brojive imenice i količinske riječi.",
+  tag: "Some / any · much / many",
+  vocab: [
+    { en: "milk", bs: "mlijeko", pos: "imenica", ex: "There is some milk in the fridge.", exBs: "U frižideru je malo mlijeka." },
+    { en: "bread", bs: "hljeb", pos: "imenica", ex: "We don't have any bread.", exBs: "Nemamo hljeba." },
+    { en: "water", bs: "voda", pos: "imenica", ex: "I drink a lot of water.", exBs: "Pijem puno vode." },
+    { en: "money", bs: "novac", pos: "imenica", ex: "How much money do you need?", exBs: "Koliko novca ti treba?" },
+    { en: "time", bs: "vrijeme", pos: "imenica", ex: "I don't have much time.", exBs: "Nemam puno vremena." },
+    { en: "people", bs: "ljudi", pos: "imenica", ex: "There are many people here.", exBs: "Ovdje je mnogo ljudi." },
+    { en: "bottle", bs: "flaša", pos: "imenica", ex: "I need two bottles of water.", exBs: "Trebaju mi dvije flaše vode." },
+    { en: "cheese", bs: "sir", pos: "imenica", ex: "There is some cheese on the table.", exBs: "Na stolu je malo sira." }
+  ],
+  grammar: {
+    title: "Some, any, much, many, a lot of",
+    lead: "Neke imenice možemo brojati (an apple, two apples), a neke ne (milk, water, money). Zato se razlikuju i riječi za količinu.",
+    rule: "<strong>some</strong> u potvrdnim rečenicama · <strong>any</strong> u odričnim i pitanjima · <strong>much</strong> uz nebrojive · <strong>many</strong> uz brojive · <strong>a lot of</strong> uz obje vrste.",
+    table: { head: ["Riječ", "Uz šta ide", "Primjer"], rows: [["some", "nebrojive i brojive, potvrdno", "some milk, some apples"], ["any", "odrično i pitanje", "any bread? / not any bread"], ["much", "nebrojive", "much water, much time"], ["many", "brojive u množini", "many people, many books"], ["a lot of", "obje vrste", "a lot of water, a lot of cars"]] },
+    bullets: [
+      "«Milk», «water», «money» i «time» su <strong>nebrojive</strong>: ne kažemo «two milks», nego «two bottles of milk».",
+      "U pitanju i odricanju obično ide <strong>any</strong>: «Do you have any bread?» / «I don't have any bread.»",
+      "<strong>Much</strong> ide uz nebrojive, <strong>many</strong> uz brojive: much time, many hours."
+    ],
+    examples: [
+      { en: "There is some milk in the fridge.", bs: "U frižideru je malo mlijeka." },
+      { en: "How many people are there?", bs: "Koliko ima ljudi?" },
+      { en: "I drink a lot of water.", bs: "Pijem puno vode." }
+    ]
+  },
+  blanks: [
+    { pre: "I need ", ans: "some", post: " milk for the cake.", hint: "some / any", bs: "Treba mi malo mlijeka za kolač." },
+    { pre: "We don't have ", ans: "any", post: " bread.", hint: "some / any", bs: "Nemamo hljeba." },
+    { pre: "How ", ans: "much", post: " money do you have?", hint: "much / many", bs: "Koliko novca imaš?" },
+    { pre: "How ", ans: "many", post: " people are in the room?", hint: "much / many", bs: "Koliko je ljudi u sobi?" },
+    { pre: "She drinks ", ans: "a lot of", post: " water.", hint: "a lot of", bs: "Ona pije puno vode." },
+    { pre: "Is there ", ans: "any", post: " cheese in the fridge?", hint: "some / any", bs: "Ima li sira u frižideru?" }
+  ],
+  quiz: [
+    { q: "Koja riječ ide uz nebrojive imenice?", opts: ["many", "much", "a few", "several"], a: 1, why: "«Much» ide uz nebrojive: much water, much time." },
+    { q: "Šta ide u pitanje «Do you have ___ bread?»", opts: ["some", "any", "much many", "a"], a: 1, why: "U pitanjima obično ide «any»." },
+    { q: "Koja je rečenica tačna?", opts: ["There are much people.", "There are many people.", "There is many people.", "There are a many people."], a: 1, why: "«People» je brojivo u množini, zato «many people» i «are»." },
+    { q: "Šta znači «a lot of»?", opts: ["malo", "puno", "ništa", "nekoliko"], a: 1, why: "«A lot of» znači puno, mnogo." },
+    { q: "Kako se kaže «dvije flaše vode»?", opts: ["two waters", "two bottle of water", "two bottles of water", "two water bottles of"], a: 2, why: "Nebrojive imenice dobijaju mjeru: two bottles of water." }
+  ],
+  reading: {
+    title: "Shopping for dinner",
+    text: [
+      "Ana wants to cook dinner for her family. She looks in the fridge: there isn't [[any|bilo kakvog]] milk and there isn't much [[cheese|sir]]. She needs some [[bread|hljeb]] too.",
+      "At the shop she buys two [[bottles|flaše]] of water, a lot of [[vegetables|povrće]] and some rice. She doesn't buy many [[sweets|slatkiši]], because her children eat too much sugar."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Šta nema u frižideru?", opts: ["Mlijeka i sira", "Hljeba i vode", "Voća", "Mesa"], a: 0, why: "«there isn't any milk and there isn't much cheese»." },
+      { q: "Šta Ana kupuje u prodavnici?", opts: ["Samo vodu", "Vodu, povrće i rižu", "Slatkiše", "Meso i hljeb"], a: 1, why: "«two bottles of water, a lot of vegetables and some rice»." },
+      { q: "Zašto ne kupuje mnogo slatkiša?", opts: ["Jer su skupi", "Jer djeca jedu previše šećera", "Jer ih ne voli", "Jer nema novca"], a: 1, why: "«because her children eat too much sugar»." }
+    ],
+    blanks: [
+      { pre: "There isn't ", ans: "any", post: " milk.", hint: "some / any", bs: "Nema mlijeka." },
+      { pre: "How ", ans: "much", post: " cheese do we need?", hint: "much / many", bs: "Koliko sira nam treba?" },
+      { pre: "She buys ", ans: "a lot of", post: " vegetables.", hint: "a lot of", bs: "Ona kupuje puno povrća." }
+    ]
+  }
+},
+{
+  day: 10,
+  title: "Sada i ovdje: present continuous",
+  desc: "Radnje koje se dešavaju upravo sada.",
+  tag: "Present continuous",
+  vocab: [
+    { en: "run", bs: "trčati", pos: "glagol", ex: "He is running in the park.", exBs: "On trči u parku." },
+    { en: "swim", bs: "plivati", pos: "glagol", ex: "They are swimming now.", exBs: "Oni sada plivaju." },
+    { en: "wear", bs: "nositi (odjeću)", pos: "glagol", ex: "She is wearing a red dress.", exBs: "Ona nosi crvenu haljinu." },
+    { en: "sit", bs: "sjediti", pos: "glagol", ex: "I am sitting near the window.", exBs: "Sjedim blizu prozora." },
+    { en: "wait", bs: "čekati", pos: "glagol", ex: "We are waiting for the bus.", exBs: "Čekamo autobus." },
+    { en: "rain", bs: "padati (kiša)", pos: "glagol", ex: "It is raining outside.", exBs: "Vani pada kiša." },
+    { en: "now", bs: "sada", pos: "prilog", ex: "I am working now.", exBs: "Sada radim." },
+    { en: "today", bs: "danas", pos: "prilog", ex: "She is at home today.", exBs: "Ona je danas kod kuće." }
+  ],
+  grammar: {
+    title: "Present continuous: am / is / are + -ing",
+    lead: "Present continuous opisuje radnju koja se dešava u trenutku govora ili oko njega. Pravimo ga od glagola to be i glavnog glagola sa nastavkom -ing.",
+    rule: "<strong>am / is / are + glagol + -ing</strong>: I am working, she is working, they are working. Odrično: I'm not working, she isn't working.",
+    table: { head: ["Ko", "Primjer", "Kratko"], rows: [["I", "I am reading.", "I'm reading."], ["you", "You are reading.", "You're reading."], ["he", "He is reading.", "He's reading."], ["she", "She is reading.", "She's reading."], ["we", "We are reading.", "We're reading."], ["they", "They are reading.", "They're reading."]] },
+    bullets: [
+      "Pravopis: <strong>run → running</strong> (udvostruči suglasnik), <strong>make → making</strong> (izbaci e), <strong>lie → lying</strong>.",
+      "Present continuous često ide sa <strong>now, right now, at the moment, today</strong>.",
+      "Pitanje: <strong>Are you working?</strong> — glagol to be ide na početak."
+    ],
+    examples: [
+      { en: "I am reading a book now.", bs: "Sada čitam knjigu." },
+      { en: "She is wearing a red dress.", bs: "Ona nosi crvenu haljinu." },
+      { en: "They are waiting for the bus.", bs: "Oni čekaju autobus." }
+    ]
+  },
+  blanks: [
+    { pre: "I am ", ans: "watching", post: " TV right now.", hint: "watch", bs: "Sada gledam televiziju." },
+    { pre: "He is ", ans: "reading", post: " a book.", hint: "read", bs: "On čita knjigu." },
+    { pre: "They are ", ans: "playing", post: " in the park.", hint: "play", bs: "Oni se igraju u parku." },
+    { pre: "It is ", ans: "raining", post: " outside.", hint: "rain", bs: "Vani pada kiša." },
+    { pre: "She is ", ans: "wearing", post: " a red dress.", hint: "wear", bs: "Ona nosi crvenu haljinu." },
+    { pre: "We are ", ans: "waiting", post: " for the bus.", hint: "wait", bs: "Čekamo autobus." }
+  ],
+  quiz: [
+    { q: "Kako se gradi present continuous?", opts: ["glagol + -s", "am / is / are + glagol + -ing", "did + glagol", "will + glagol"], a: 1, why: "Present continuous = to be + glagol sa -ing." },
+    { q: "Koji je ispravan oblik glagola «run»?", opts: ["runing", "running", "runnning", "runsing"], a: 1, why: "Kod kratkih glagola udvostručujemo suglasnik: run → running." },
+    { q: "Koja rečenica opisuje radnju koja se dešava sada?", opts: ["I work every day.", "I am working now.", "I worked yesterday.", "I will work tomorrow."], a: 1, why: "«Now» i «am working» pokazuju radnju u toku." },
+    { q: "Kako se kaže «Ona ne čita»?", opts: ["She not reading.", "She isn't reading.", "She don't reading.", "She doesn't reading."], a: 1, why: "Odricanje ide kroz glagol to be: she isn't reading." },
+    { q: "Šta znači «They are swimming»?", opts: ["Oni plivaju sada", "Oni plivaju svaki dan", "Oni su plivali", "Oni će plivati"], a: 0, why: "Present continuous znači radnja u toku, sada." }
+  ],
+  reading: {
+    title: "At the park",
+    text: [
+      "It is a warm Saturday. Many people are sitting in the park. Two children are [[running|trče]] near the trees, and a woman is [[reading|čita]] a book on a bench.",
+      "A man is [[wearing|nosi]] a blue jacket and he is [[waiting|čeka]] for his friend. Near the water, some students are [[playing|igraju]] guitar. Everybody is enjoying the sunny day."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Kakav je dan?", opts: ["Kišovit", "Topao i sunčan", "Hladan", "Vjetrovit"], a: 1, why: "«It is a warm Saturday» i «sunny day»." },
+      { q: "Šta radi žena na klupi?", opts: ["Spava", "Čita knjigu", "Piše", "Pjeva"], a: 1, why: "«a woman is reading a book on a bench»." },
+      { q: "Šta rade studenti kod vode?", opts: ["Plivaju", "Sviraju gitaru", "Trče", "Jedu"], a: 1, why: "«some students are playing guitar»." }
+    ],
+    blanks: [
+      { pre: "The children are ", ans: "running", post: " near the trees.", hint: "run", bs: "Djeca trče blizu drveća." },
+      { pre: "A woman is ", ans: "reading", post: " a book.", hint: "read", bs: "Žena čita knjigu." },
+      { pre: "He is ", ans: "waiting", post: " for his friend.", hint: "wait", bs: "On čeka svog prijatelja." }
+    ]
+  }
+},
+{
+  day: 11,
+  title: "Navika ili sada: dva sadašnja vremena",
+  desc: "Kada ide present simple, a kada present continuous.",
+  tag: "Simple vs continuous",
+  vocab: [
+    { en: "always", bs: "uvijek", pos: "prilog", ex: "She always drinks tea.", exBs: "Ona uvijek pije čaj." },
+    { en: "never", bs: "nikad", pos: "prilog", ex: "He never eats meat.", exBs: "On nikad ne jede meso." },
+    { en: "sometimes", bs: "ponekad", pos: "prilog", ex: "We sometimes go to the cinema.", exBs: "Ponekad idemo u kino." },
+    { en: "at the moment", bs: "trenutno", pos: "izraz", ex: "She is busy at the moment.", exBs: "Ona je trenutno zauzeta." },
+    { en: "right now", bs: "upravo sada", pos: "izraz", ex: "I am cooking right now.", exBs: "Upravo sada kuvam." },
+    { en: "every weekend", bs: "svaki vikend", pos: "izraz", ex: "They visit us every weekend.", exBs: "Posjećuju nas svaki vikend." },
+    { en: "this week", bs: "ove sedmice", pos: "izraz", ex: "He is working in Tuzla this week.", exBs: "On ove sedmice radi u Tuzli." },
+    { en: "look!", bs: "pogledaj!", pos: "uzvik", ex: "Look! It is snowing.", exBs: "Pogledaj! Pada snijeg." }
+  ],
+  grammar: {
+    title: "Present simple ili present continuous?",
+    lead: "Oba vremena govore o sadašnjosti, ali na različit način. Present simple opisuje naviku, a present continuous radnju koja je u toku.",
+    rule: "<strong>Navika:</strong> every day, usually, always, never → present simple (I work). <strong>Sada:</strong> now, right now, at the moment, look! → present continuous (I am working).",
+    table: { head: ["Pitanje", "Vrijeme", "Primjer"], rows: [["Kako često?", "present simple", "I go to work by bus."], ["Šta radiš sada?", "present continuous", "I am going to work now."], ["Uvijek isto?", "present simple", "She always drinks tea."], ["Samo danas?", "present continuous", "She is drinking tea today."], ["Nikad?", "present simple", "He never eats meat."], ["Trenutno?", "present continuous", "He is eating at the moment."]] },
+    bullets: [
+      "Ključne riječi za naviku: <strong>every day, usually, always, often, never, sometimes</strong>.",
+      "Ključne riječi za sada: <strong>now, right now, at the moment, today, this week, look!</strong>",
+      "Neka značenja se mijenjaju: «I think» = mislim (mišljenje), «I am thinking» = razmišljam sada."
+    ],
+    examples: [
+      { en: "I usually drink coffee, but today I am drinking tea.", bs: "Obično pijem kafu, ali danas pijem čaj." },
+      { en: "She works in a bank.", bs: "Ona radi u banci." },
+      { en: "Look! It is raining.", bs: "Pogledaj! Pada kiša." }
+    ]
+  },
+  blanks: [
+    { pre: "I ", ans: "drink", post: " coffee every morning.", hint: "drink", bs: "Pijem kafu svako jutro." },
+    { pre: "Right now I am ", ans: "drinking", post: " tea.", hint: "drink", bs: "Upravo sada pijem čaj." },
+    { pre: "She usually ", ans: "goes", post: " to work by bus.", hint: "go", bs: "Ona obično ide na posao autobusom." },
+    { pre: "Look! It ", ans: "is", post: " raining.", hint: "to be", bs: "Pogledaj! Pada kiša." },
+    { pre: "They are ", ans: "playing", post: " football now.", hint: "play", bs: "Oni sada igraju fudbal." },
+    { pre: "They ", ans: "play", post: " football every Sunday.", hint: "play", bs: "Oni igraju fudbal svake nedjelje." }
+  ],
+  quiz: [
+    { q: "Koja rečenica opisuje naviku?", opts: ["I am reading now.", "I read every evening.", "I am reading a book today.", "Look! I am reading."], a: 1, why: "«Every evening» pokazuje naviku, zato present simple: I read." },
+    { q: "Koja riječ traži present continuous?", opts: ["usually", "every day", "right now", "never"], a: 2, why: "«Right now» znači upravo sada, zato present continuous." },
+    { q: "Šta ide u rečenicu «She usually ___ tea»?", opts: ["is drinking", "drinks", "drinking", "drink"], a: 1, why: "«Usually» traži present simple, a uz «she» glagol dobija -s: drinks." },
+    { q: "Šta ide u rečenicu «Look! The baby ___»?", opts: ["sleeps", "is sleeping", "sleep", "are sleeping"], a: 1, why: "«Look!» i radnja u toku traže present continuous: is sleeping." },
+    { q: "Šta znači «He is working in Tuzla this week»?", opts: ["On stalno radi u Tuzli", "On ove sedmice radi u Tuzli", "On je radio u Tuzli", "On će raditi u Tuzli"], a: 1, why: "Present continuous može opisati privremenu situaciju: ove sedmice." }
+  ],
+  reading: {
+    title: "A busy Tuesday",
+    text: [
+      "Lejla usually [[works|radi]] in an office, but today she is working at home. Her son is [[sick|bolestan]], so she is [[taking care|brine]] of him.",
+      "Right now, the boy is [[sleeping|spava]] and Lejla is [[drinking|pije]] coffee. She [[always|uvijek]] drinks coffee in the morning. Later, she is going to finish her work [[online|na internetu]]."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Gdje Lejla obično radi?", opts: ["Kod kuće", "U kancelariji", "U školi", "U bolnici"], a: 1, why: "«Lejla usually works in an office» — obično radi u kancelariji." },
+      { q: "Zašto danas radi kod kuće?", opts: ["Jer je ona bolesna", "Jer je njen sin bolestan", "Jer je praznik", "Jer nema autobus"], a: 1, why: "«Her son is sick, so she is taking care of him»." },
+      { q: "Šta sin sada radi?", opts: ["Spava", "Pije kafu", "Radi", "Igra se"], a: 0, why: "«the boy is sleeping» — dječak spava." }
+    ],
+    blanks: [
+      { pre: "She usually ", ans: "works", post: " in an office.", hint: "work", bs: "Ona obično radi u kancelariji." },
+      { pre: "Today she is ", ans: "working", post: " at home.", hint: "work", bs: "Danas radi kod kuće." },
+      { pre: "The boy is ", ans: "sleeping", post: " now.", hint: "sleep", bs: "Dječak sada spava." }
+    ]
+  }
+},
+{
+  day: 12,
+  title: "Mogu i ne mogu: can i can't",
+  desc: "Kako se izražava sposobnost i kako se traži dozvola.",
+  tag: "Can / can't",
+  vocab: [
+    { en: "swim", bs: "plivati", pos: "glagol", ex: "I can swim very well.", exBs: "Znam dobro plivati." },
+    { en: "sing", bs: "pjevati", pos: "glagol", ex: "She can sing beautifully.", exBs: "Ona zna lijepo pjevati." },
+    { en: "dance", bs: "plesati", pos: "glagol", ex: "They can dance all night.", exBs: "Oni mogu plesati cijelu noć." },
+    { en: "ride", bs: "voziti (bicikl)", pos: "glagol", ex: "He can ride a bike.", exBs: "On zna voziti bicikl." },
+    { en: "draw", bs: "crtati", pos: "glagol", ex: "My daughter can draw very well.", exBs: "Moja kći zna vrlo dobro crtati." },
+    { en: "help", bs: "pomoći", pos: "glagol", ex: "Can you help me, please?", exBs: "Možeš li mi pomoći, molim te?" },
+    { en: "hear", bs: "čuti", pos: "glagol", ex: "I can't hear you.", exBs: "Ne mogu te čuti." },
+    { en: "well", bs: "dobro", pos: "prilog", ex: "She speaks English well.", exBs: "Ona dobro govori engleski." }
+  ],
+  grammar: {
+    title: "Can i can't",
+    lead: "«Can» znači moći, umjeti ili smjeti. Iza njega glagol uvijek dolazi u osnovnom obliku, bez -s i bez «to».",
+    rule: "<strong>can + glagol</strong> (I can swim) · Odrično: <strong>can't</strong> (cannot) · Pitanje: <strong>Can</strong> + ko + glagol? (Can you swim?)",
+    table: { head: ["Vrsta", "Primjer", "Bosanski"], rows: [["Potvrdno", "I can swim.", "Znam plivati."], ["Odrično", "I can't swim.", "Ne znam plivati."], ["Pitanje", "Can you swim?", "Znaš li plivati?"], ["Kratki odgovor", "Yes, I can. / No, I can't.", "Da. / Ne."], ["Dozvola", "Can I open the window?", "Mogu li otvoriti prozor?"], ["Zabrana", "You can't park here.", "Ne smiješ parkirati ovdje."]] },
+    bullets: [
+      "Iza <strong>can</strong> nikad ne ide «to»: «I can swim», ne «I can to swim».",
+      "<strong>Can</strong> je isti za sve: I can, she can, they can. Nema «cans».",
+      "Pitanje se pravi prebacivanjem <strong>can</strong> na početak: «Can you help me?»"
+    ],
+    examples: [
+      { en: "I can swim, but I can't dance.", bs: "Znam plivati, ali ne znam plesati." },
+      { en: "Can you help me, please?", bs: "Možeš li mi pomoći, molim te?" },
+      { en: "She can speak three languages.", bs: "Ona može govoriti tri jezika." }
+    ]
+  },
+  blanks: [
+    { pre: "She can ", ans: "sing", post: " very well.", hint: "sing", bs: "Ona zna vrlo dobro pjevati." },
+    { pre: "I can't ", ans: "hear", post: " you.", hint: "hear", bs: "Ne mogu te čuti." },
+    { pre: "", ans: "Can", post: " you help me, please?", hint: "moći", bs: "Možeš li mi pomoći, molim te?" },
+    { pre: "He can ", ans: "ride", post: " a bike.", hint: "ride", bs: "On zna voziti bicikl." },
+    { pre: "They can't ", ans: "swim", post: " in this lake.", hint: "swim", bs: "Oni ne znaju plivati u ovom jezeru." },
+    { pre: "My daughter can ", ans: "draw", post: " very well.", hint: "draw", bs: "Moja kći zna vrlo dobro crtati." }
+  ],
+  quiz: [
+    { q: "Koja je rečenica tačna?", opts: ["She can sings.", "She can sing.", "She cans sing.", "She can to sing."], a: 1, why: "Iza «can» ide osnovni oblik glagola, bez -s i bez «to»." },
+    { q: "Kako se pravi pitanje sa «can»?", opts: ["You can swim?", "Can you swim?", "Do you can swim?", "Are you can swim?"], a: 1, why: "«Can» ide na početak rečenice." },
+    { q: "Šta znači «I can't come»?", opts: ["Ne mogu doći", "Mogu doći", "Ne želim doći", "Doći ću kasnije"], a: 0, why: "«Can't» znači ne mogu." },
+    { q: "Koji je tačan odrični oblik?", opts: ["can no", "not can", "can't", "don't can"], a: 2, why: "Odrično je «can't» ili «cannot»." },
+    { q: "Šta znači «Can I open the window?»", opts: ["Znam otvoriti prozor", "Mogu li otvoriti prozor?", "Ne mogu otvoriti prozor", "Otvori prozor!"], a: 1, why: "«Can I…?» je pitanje za dozvolu." }
+  ],
+  reading: {
+    title: "What can you do?",
+    text: [
+      "My name is Tarik. I can [[swim|plivati]] and I can [[ride|voziti]] a bike, but I can't [[dance|plesati]]. My sister can dance very [[well|dobro]], and she can also sing.",
+      "At work, I can [[help|pomoći]] my colleagues with computers. I can't speak German, but I can [[understand|razumjeti]] a little. Next year, I want to learn Italian."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Šta Tarik ne zna raditi?", opts: ["Plivati", "Plesati", "Voziti bicikl", "Pomoći kolegama"], a: 1, why: "«I can't dance» — ne zna plesati." },
+      { q: "Šta Tarikova sestra zna?", opts: ["Samo plesati", "Plesati i pjevati", "Plivati", "Govoriti njemački"], a: 1, why: "«she can dance very well, and she can also sing»." },
+      { q: "Čemu se Tarik nada sljedeće godine?", opts: ["Novom poslu", "Učenju italijanskog", "Putovanju", "Novom autu"], a: 1, why: "«Next year, I want to learn Italian»." }
+    ],
+    blanks: [
+      { pre: "I can ", ans: "swim", post: " very well.", hint: "swim", bs: "Znam vrlo dobro plivati." },
+      { pre: "She can't ", ans: "speak", post: " German.", hint: "speak", bs: "Ona ne zna govoriti njemački." },
+      { pre: "", ans: "Can", post: " you ride a bike?", hint: "moći", bs: "Znaš li voziti bicikl?" }
+    ]
+  }
+}
+);
+LESSONS.push(
+{
+  day: 13,
+  title: "Juče je bilo: was i were",
+  desc: "Glagol to be u prošlom vremenu.",
+  tag: "Was / were",
+  vocab: [
+    { en: "yesterday", bs: "juče", pos: "prilog", ex: "I was at home yesterday.", exBs: "Juče sam bio kod kuće." },
+    { en: "last week", bs: "prošle sedmice", pos: "izraz", ex: "She was in Mostar last week.", exBs: "Ona je bila u Mostaru prošle sedmice." },
+    { en: "born", bs: "rođen", pos: "pridjev", ex: "I was born in Sarajevo.", exBs: "Rođen sam u Sarajevu." },
+    { en: "tired", bs: "umoran", pos: "pridjev", ex: "We were very tired.", exBs: "Bili smo vrlo umorni." },
+    { en: "hungry", bs: "gladan", pos: "pridjev", ex: "The children were hungry.", exBs: "Djeca su bila gladna." },
+    { en: "cold", bs: "hladan", pos: "pridjev", ex: "It was cold last night.", exBs: "Sinoć je bilo hladno." },
+    { en: "angry", bs: "ljut", pos: "pridjev", ex: "My father was angry.", exBs: "Moj otac je bio ljut." },
+    { en: "together", bs: "zajedno", pos: "prilog", ex: "We were together all day.", exBs: "Bili smo zajedno cijeli dan." }
+  ],
+  grammar: {
+    title: "Was i were: to be u prošlosti",
+    lead: "Kad govorimo o prošlosti, glagol to be ima dva oblika: was i were. Was ide uz I, he, she, it, a were uz you, we, they.",
+    rule: "I / he / she / it <strong>was</strong> · you / we / they <strong>were</strong>. Odrično: wasn't / weren't. Pitanje: Was he…? Were they…?",
+    table: { head: ["Ko", "Potvrdno", "Odrično", "Pitanje"], rows: [["I", "I was", "I wasn't", "Was I…?"], ["he", "he was", "he wasn't", "Was he…?"], ["she", "she was", "she wasn't", "Was she…?"], ["you", "you were", "you weren't", "Were you…?"], ["we", "we were", "we weren't", "Were we…?"], ["they", "they were", "they weren't", "Were they…?"]] },
+    bullets: [
+      "Uz <strong>I, he, she, it</strong> ide <strong>was</strong>; uz <strong>you, we, they</strong> ide <strong>were</strong>.",
+      "«You» je uvijek <strong>were</strong>, i kad govorimo jednoj osobi: «You were right.»",
+      "Kratki oblici u govoru: «I was» → «I was» (bez promjene), a odrično «wasn't», «weren't»."
+    ],
+    examples: [
+      { en: "I was born in Sarajevo.", bs: "Rođen sam u Sarajevu." },
+      { en: "They were at home yesterday.", bs: "Juče su bili kod kuće." },
+      { en: "It was cold last night.", bs: "Sinoć je bilo hladno." }
+    ]
+  },
+  blanks: [
+    { pre: "I ", ans: "was", post: " at home yesterday.", hint: "was / were", bs: "Juče sam bio kod kuće." },
+    { pre: "They ", ans: "were", post: " very tired.", hint: "was / were", bs: "Bili su vrlo umorni." },
+    { pre: "She ", ans: "was", post: " born in Sarajevo.", hint: "was / were", bs: "Rođena je u Sarajevu." },
+    { pre: "We ", ans: "were", post: " happy together.", hint: "was / were", bs: "Bili smo sretni zajedno." },
+    { pre: "It ", ans: "was", post: " cold last night.", hint: "was / were", bs: "Sinoć je bilo hladno." },
+    { pre: "", ans: "Were", post: " you at school yesterday?", hint: "was / were", bs: "Bio si juče u školi?" }
+  ],
+  quiz: [
+    { q: "Šta ide uz «they» u prošlosti?", opts: ["was", "were", "is", "are"], a: 1, why: "Uz you, we, they ide «were»." },
+    { q: "Koja je rečenica tačna?", opts: ["I were at home.", "I was at home.", "I is at home.", "I been at home."], a: 1, why: "Uz «I» ide «was»." },
+    { q: "Kako se kaže «Nije bilo hladno»?", opts: ["It wasn't cold.", "It weren't cold.", "It not was cold.", "It didn't cold."], a: 0, why: "Odrično od «it was» je «it wasn't»." },
+    { q: "Kako se pravi pitanje «Were you tired?»", opts: ["You were tired?", "Were you tired?", "Did you were tired?", "Was you tired?"], a: 1, why: "Kod glagola to be, oblik glagola ide na početak pitanja." },
+    { q: "Šta znači «She was born in Tuzla»?", opts: ["Ona živi u Tuzli", "Rođena je u Tuzli", "Ona je bila u Tuzli", "Ona ide u Tuzlu"], a: 1, why: "«Was born» znači rođen/rođena." }
+  ],
+  reading: {
+    title: "Yesterday",
+    text: [
+      "Yesterday was a long day. I was at work until six, and I was very [[tired|umoran]]. My wife was at home with the children because the little one was [[sick|bolestan]].",
+      "In the evening, we were all [[together|zajedno]]. It was cold outside, so we were in the living room with a warm [[blanket|deka]]. The children were [[happy|sretna]] because we watched a funny film."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Gdje je osoba bila do šest?", opts: ["Kod kuće", "Na poslu", "U školi", "Kod doktora"], a: 1, why: "«I was at work until six» — bio je na poslu do šest." },
+      { q: "Zašto je žena bila kod kuće?", opts: ["Jer je bila umorna", "Jer je dijete bolesno", "Jer je bilo hladno", "Jer je bilo nedjelja"], a: 1, why: "«because the little one was sick»." },
+      { q: "Zašto su bili u dnevnoj sobi?", opts: ["Jer je vani bilo hladno", "Jer su gledali utakmicu", "Jer su imali goste", "Jer je bilo ljeto"], a: 0, why: "«It was cold outside, so we were in the living room»." }
+    ],
+    blanks: [
+      { pre: "I ", ans: "was", post: " at work until six.", hint: "was / were", bs: "Bio sam na poslu do šest." },
+      { pre: "The children ", ans: "were", post: " happy.", hint: "was / were", bs: "Djeca su bila sretna." },
+      { pre: "It ", ans: "was", post: " cold outside.", hint: "was / were", bs: "Vani je bilo hladno." }
+    ]
+  }
+},
+{
+  day: 14,
+  title: "Prošlost sa -ed",
+  desc: "Pravilni glagoli u prošlom vremenu.",
+  tag: "Past simple · -ed",
+  vocab: [
+    { en: "visit", bs: "posjetiti", pos: "glagol", ex: "I visited my grandmother.", exBs: "Posjetio sam svoju baku." },
+    { en: "call", bs: "pozvati", pos: "glagol", ex: "She called me last night.", exBs: "Ona me pozvala sinoć." },
+    { en: "clean", bs: "čistiti", pos: "glagol", ex: "He cleaned his room.", exBs: "On je očistio svoju sobu." },
+    { en: "walk", bs: "šetati", pos: "glagol", ex: "We walked in the park.", exBs: "Šetali smo parkom." },
+    { en: "stop", bs: "zaustaviti se", pos: "glagol", ex: "The bus stopped here.", exBs: "Autobus se zaustavio ovdje." },
+    { en: "travel", bs: "putovati", pos: "glagol", ex: "They travelled by train.", exBs: "Putovali su vozom." },
+    { en: "arrive", bs: "stići", pos: "glagol", ex: "We arrived at nine.", exBs: "Stigli smo u devet." },
+    { en: "listen", bs: "slušati", pos: "glagol", ex: "I listened to music.", exBs: "Slušao sam muziku." }
+  ],
+  grammar: {
+    title: "Past simple: pravilni glagoli",
+    lead: "Pravilni engleski glagoli u prošlom vremenu dobijaju nastavak -ed. Taj oblik je isti za sve osobe.",
+    rule: "glagol + <strong>-ed</strong>: work → worked, visit → visited. Isto za I, you, he, she, we, they.",
+    table: { head: ["Osnovni oblik", "Prošlost", "Pravilo"], rows: [["work", "worked", "dodaj -ed"], ["visit", "visited", "dodaj -ed"], ["live", "lived", "glagol na -e: dodaj -d"], ["study", "studied", "suglasnik + y → ied"], ["stop", "stopped", "udvostruči suglasnik"], ["travel", "travelled", "udvostruči l"], ["arrive", "arrived", "glagol na -e: dodaj -d"]] },
+    bullets: [
+      "Kod glagola koji završavaju na <strong>-e</strong> dodajemo samo <strong>-d</strong>: live → lived, arrive → arrived.",
+      "Kod suglasnik + <strong>y</strong>, y prelazi u <strong>i</strong>: study → studied, try → tried.",
+      "Kratki glagoli udvostručuju zadnji suglasnik: stop → stopped, plan → planned."
+    ],
+    examples: [
+      { en: "I visited my grandmother last week.", bs: "Prošle sedmice sam posjetio baku." },
+      { en: "We walked in the park.", bs: "Šetali smo parkom." },
+      { en: "The bus stopped in front of the hotel.", bs: "Autobus se zaustavio ispred hotela." }
+    ]
+  },
+  blanks: [
+    { pre: "I ", ans: "visited", post: " my grandmother last week.", hint: "visit", bs: "Prošle sedmice sam posjetio baku." },
+    { pre: "She ", ans: "called", post: " me last night.", hint: "call", bs: "Sinoć me pozvala." },
+    { pre: "He ", ans: "cleaned", post: " his room.", hint: "clean", bs: "On je očistio svoju sobu." },
+    { pre: "They ", ans: "travelled", post: " by train.", hint: "travel", bs: "Putovali su vozom." },
+    { pre: "We ", ans: "arrived", post: " at nine.", hint: "arrive", bs: "Stigli smo u devet." },
+    { pre: "I ", ans: "listened", post: " to music.", hint: "listen", bs: "Slušao sam muziku." }
+  ],
+  quiz: [
+    { q: "Kako glasi prošlost glagola «study»?", opts: ["studyed", "studied", "studed", "studies"], a: 1, why: "Suglasnik + y prelazi u ied: study → studied." },
+    { q: "Kako glasi prošlost glagola «live»?", opts: ["liveed", "lived", "livied", "lives"], a: 1, why: "Glagoli na -e dobijaju samo -d: live → lived." },
+    { q: "Kako glasi prošlost glagola «stop»?", opts: ["stoped", "stopped", "stopeed", "stops"], a: 1, why: "Kratki glagoli udvostručuju suglasnik: stop → stopped." },
+    { q: "Koja rečenica je u prošlosti?", opts: ["I work every day.", "I worked yesterday.", "I am working now.", "I will work tomorrow."], a: 1, why: "«Worked» je prošlost, a «yesterday» to potvrđuje." },
+    { q: "Da li se oblik mijenja po osobama?", opts: ["Da, svaka osoba ima svoj oblik", "Ne, isti je za sve osobe", "Samo za he i she", "Samo u množini"], a: 1, why: "Kod pravilnih glagola u past simpleu oblik je isti za sve: I worked, she worked." }
+  ],
+  reading: {
+    title: "A weekend in Mostar",
+    text: [
+      "Last weekend we [[travelled|putovali]] to Mostar. We arrived on Friday evening and we [[stayed|ostali]] in a small hotel near the old bridge. The room was clean and quiet.",
+      "On Saturday we [[walked|šetali]] through the old town. We [[visited|posjetili]] a museum and we listened to music in the street. In the evening, we [[called|pozvali]] our family and told them about the trip."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Kada su stigli u Mostar?", opts: ["U petak uvečer", "U subotu ujutro", "U nedjelju", "U četvrtak"], a: 0, why: "«We arrived on Friday evening» — u petak uvečer." },
+      { q: "Gdje su odsjeli?", opts: ["Kod prijatelja", "U malom hotelu", "U stanu", "U hostelu daleko od mosta"], a: 1, why: "«we stayed in a small hotel near the old bridge»." },
+      { q: "Šta su radili u subotu?", opts: ["Šetali i posjetili muzej", "Radili", "Plivali", "Otišli kući"], a: 0, why: "«we walked through the old town. We visited a museum»." }
+    ],
+    blanks: [
+      { pre: "We ", ans: "travelled", post: " to Mostar.", hint: "travel", bs: "Putovali smo u Mostar." },
+      { pre: "We ", ans: "visited", post: " a museum.", hint: "visit", bs: "Posjetili smo muzej." },
+      { pre: "They ", ans: "called", post: " their family.", hint: "call", bs: "Pozvali su svoju porodicu." }
+    ]
+  }
+},
+{
+  day: 15,
+  title: "Nepravilni glagoli: went, saw, had",
+  desc: "Najčešći nepravilni glagoli u prošlom vremenu.",
+  tag: "Past simple · nepravilni",
+  vocab: [
+    { en: "go", bs: "ići", pos: "glagol", ex: "I went to the market yesterday.", exBs: "Juče sam išao na pijacu." },
+    { en: "see", bs: "vidjeti", pos: "glagol", ex: "She saw a film last night.", exBs: "Sinoć je gledala film." },
+    { en: "have", bs: "imati", pos: "glagol", ex: "We had a good time.", exBs: "Lijepo smo se proveli." },
+    { en: "do", bs: "raditi", pos: "glagol", ex: "I did my homework.", exBs: "Uradio sam zadaću." },
+    { en: "eat", bs: "jesti", pos: "glagol", ex: "They ate pizza.", exBs: "Jeli su picu." },
+    { en: "buy", bs: "kupiti", pos: "glagol", ex: "He bought a new phone.", exBs: "Kupio je novi telefon." },
+    { en: "come", bs: "doći", pos: "glagol", ex: "They came at eight.", exBs: "Došli su u osam." },
+    { en: "take", bs: "uzeti", pos: "glagol", ex: "She took the bus.", exBs: "Uzela je autobus." }
+  ],
+  grammar: {
+    title: "Past simple: nepravilni glagoli",
+    lead: "Mnogi engleski glagoli ne dobijaju -ed. Njihov prošli oblik je poseban i uči se napamet. Dobra vijest: isti je za sve osobe.",
+    rule: "Nepravilni glagoli imaju svoj prošli oblik: go → <strong>went</strong>, see → <strong>saw</strong>, have → <strong>had</strong>. Isto za I, she, they.",
+    table: { head: ["Sada", "Prošlost", "Bosanski"], rows: [["go", "went", "išao"], ["see", "saw", "vidio"], ["have", "had", "imao"], ["do", "did", "radio"], ["eat", "ate", "jeo"], ["buy", "bought", "kupio"], ["come", "came", "došao"], ["take", "took", "uzeo"]] },
+    bullets: [
+      "Nepravilni oblici se ne dobijaju pravilom, samo <strong>učenjem i ponavljanjem</strong>.",
+      "Nema razlike po osobama: «I went», «she went», «they went» — uvijek isto.",
+      "Pazi na parove koji se lako miješaju: <strong>saw</strong> (vidio) i <strong>was</strong> (bio); <strong>went</strong> (išao) i <strong>want</strong> (željeti)."
+    ],
+    examples: [
+      { en: "I went to the market yesterday.", bs: "Juče sam išao na pijacu." },
+      { en: "She saw a good film.", bs: "Gledala je dobar film." },
+      { en: "We had a good time.", bs: "Lijepo smo se proveli." }
+    ]
+  },
+  blanks: [
+    { pre: "I ", ans: "went", post: " to the market yesterday.", hint: "go", bs: "Juče sam išao na pijacu." },
+    { pre: "She ", ans: "saw", post: " a film last night.", hint: "see", bs: "Sinoć je gledala film." },
+    { pre: "We ", ans: "ate", post: " pizza in the restaurant.", hint: "eat", bs: "Jeli smo picu u restoranu." },
+    { pre: "He ", ans: "bought", post: " a new phone.", hint: "buy", bs: "Kupio je novi telefon." },
+    { pre: "They ", ans: "came", post: " at eight.", hint: "come", bs: "Došli su u osam." },
+    { pre: "I ", ans: "did", post: " my homework.", hint: "do", bs: "Uradio sam svoju zadaću." }
+  ],
+  quiz: [
+    { q: "Koji je prošli oblik glagola «go»?", opts: ["goed", "went", "gone", "goes"], a: 1, why: "«Go» je nepravilan: go → went." },
+    { q: "Koji je prošli oblik glagola «buy»?", opts: ["buyed", "bought", "buied", "buys"], a: 1, why: "«Buy» je nepravilan: buy → bought." },
+    { q: "Šta znači «We had a good time»?", opts: ["Imali smo dobro vrijeme", "Lijepo smo se proveli", "Bili smo na vremenu", "Čekali smo"], a: 1, why: "«To have a good time» znači lijepo se provesti." },
+    { q: "Koja je rečenica tačna?", opts: ["She saw a film.", "She seed a film.", "She sawed a film.", "She sees a film yesterday."], a: 0, why: "Prošli oblik glagola «see» je «saw»." },
+    { q: "Da li se nepravilni oblik mijenja po osobama?", opts: ["Da, uvijek", "Ne, isti je za sve osobe", "Samo za he", "Samo u jednini"], a: 1, why: "Isti oblik za sve: I went, she went, they went." }
+  ],
+  reading: {
+    title: "Last weekend",
+    text: [
+      "Last weekend, my friend and I [[went|išli]] to the mountains. We [[took|uzeli]] a bus early in the morning and we arrived at ten. The weather was beautiful.",
+      "We [[saw|vidjeli]] a small village and we [[ate|jeli]] lunch in a local restaurant. I [[bought|kupio]] a present for my mother there. We came home late, but we had a great day."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Gdje su išli prošlog vikenda?", opts: ["Na more", "U planine", "U grad", "U školu"], a: 1, why: "«we went to the mountains» — u planine." },
+      { q: "Kada su stigli?", opts: ["U osam", "U deset", "U podne", "Uvečer"], a: 1, why: "«we arrived at ten» — stigli su u deset." },
+      { q: "Šta je osoba kupila?", opts: ["Kartu", "Poklon za majku", "Hranu", "Knjigu"], a: 1, why: "«I bought a present for my mother»." }
+    ],
+    blanks: [
+      { pre: "We ", ans: "went", post: " to the mountains.", hint: "go", bs: "Išli smo u planine." },
+      { pre: "We ", ans: "ate", post: " lunch in a restaurant.", hint: "eat", bs: "Jeli smo ručak u restoranu." },
+      { pre: "I ", ans: "bought", post: " a present.", hint: "buy", bs: "Kupio sam poklon." }
+    ]
+  }
+},
+{
+  day: 16,
+  title: "Nisam išao: didn't i did",
+  desc: "Odricanje i pitanja u prošlom vremenu.",
+  tag: "Past simple · didn't/did",
+  vocab: [
+    { en: "enjoy", bs: "uživati", pos: "glagol", ex: "I enjoyed the film.", exBs: "Uživao sam u filmu." },
+    { en: "stay", bs: "ostati", pos: "glagol", ex: "We stayed at home.", exBs: "Ostali smo kod kuće." },
+    { en: "happen", bs: "desiti se", pos: "glagol", ex: "What happened?", exBs: "Šta se desilo?" },
+    { en: "invite", bs: "pozvati u goste", pos: "glagol", ex: "She invited her friends.", exBs: "Pozvala je svoje prijatelje." },
+    { en: "miss", bs: "propustiti", pos: "glagol", ex: "I missed the bus.", exBs: "Propustio sam autobus." },
+    { en: "close", bs: "zatvoriti", pos: "glagol", ex: "He closed the door.", exBs: "Zatvorio je vrata." },
+    { en: "open", bs: "otvoriti", pos: "glagol", ex: "She opened the window.", exBs: "Otvorila je prozor." },
+    { en: "try", bs: "probati", pos: "glagol", ex: "I tried the soup.", exBs: "Probao sam supu." }
+  ],
+  grammar: {
+    title: "Odricanje i pitanje u prošlosti",
+    lead: "U prošlom vremenu odricanje i pitanje prave se pomoćnim glagolom did. Poslije njega glavni glagol se vraća u osnovni oblik.",
+    rule: "Odrično: <strong>didn't + glagol</strong> (I didn't go) · Pitanje: <strong>Did + ko + glagol?</strong> (Did you go?) · Kratki odgovor: Yes, I did. / No, I didn't.",
+    table: { head: ["Vrsta", "Primjer", "Pravilo"], rows: [["Potvrdno", "I went to work.", "nepravilni oblik"], ["Odrično", "I didn't go to work.", "didn't + osnovni oblik"], ["Odrično", "She didn't see him.", "ne «didn't saw»"], ["Pitanje", "Did you go to work?", "Did + ko + osnovni oblik"], ["Pitanje", "Did she see him?", "bez -ed i bez nepravilnog oblika"], ["Kratki odgovor", "No, I didn't.", "samo did / didn't"]] },
+    bullets: [
+      "Poslije <strong>didn't</strong> glagol je u osnovnom obliku: «didn't go», ne «didn't went».",
+      "U pitanju isto: «Did you see him?», ne «Did you saw him?»",
+      "Glagol <strong>to be</strong> je izuzetak: ne koristi did. «Were you at home?», ne «Did you were at home?»"
+    ],
+    examples: [
+      { en: "I didn't go to work yesterday.", bs: "Juče nisam išao na posao." },
+      { en: "Did you see the film?", bs: "Jesi li gledao film?" },
+      { en: "She didn't like the food.", bs: "Nije joj se svidjela hrana." }
+    ]
+  },
+  blanks: [
+    { pre: "I ", ans: "didn't", post: " go to work yesterday.", hint: "did + not", bs: "Juče nisam išao na posao." },
+    { pre: "", ans: "Did", post: " you see the film?", hint: "pomoćni glagol", bs: "Jesi li gledao film?" },
+    { pre: "She ", ans: "didn't", post: " like the food.", hint: "did + not", bs: "Nije joj se svidjela hrana." },
+    { pre: "We ", ans: "didn't", post: " stay at home.", hint: "did + not", bs: "Nismo ostali kod kuće." },
+    { pre: "", ans: "Did", post: " they invite their friends?", hint: "pomoćni glagol", bs: "Jesu li pozvali svoje prijatelje?" },
+    { pre: "He ", ans: "didn't", post: " open the window.", hint: "did + not", bs: "On nije otvorio prozor." }
+  ],
+  quiz: [
+    { q: "Koja je rečenica tačna?", opts: ["I didn't went home.", "I didn't go home.", "I don't went home.", "I not go home."], a: 1, why: "Poslije «didn't» ide osnovni oblik glagola: didn't go." },
+    { q: "Kako se pravi pitanje od «You saw him»?", opts: ["Did you saw him?", "Did you see him?", "Do you saw him?", "You did see him?"], a: 1, why: "«Did» + osnovni oblik: Did you see him?" },
+    { q: "Koji je tačan kratki odgovor na «Did she call?»", opts: ["Yes, she called.", "Yes, she did.", "Yes, she does.", "Yes, she was."], a: 1, why: "Kratki odgovor koristi pomoćni glagol: Yes, she did." },
+    { q: "Koji glagol ne koristi «did» u pitanju?", opts: ["go", "see", "be", "eat"], a: 2, why: "Glagol «to be» ima svoja pitanja: Were you…? Was he…?" },
+    { q: "Šta znači «I didn't enjoy the film»?", opts: ["Nisam uživao u filmu", "Uživao sam u filmu", "Nisam gledao film", "Gledat ću film"], a: 0, why: "«Didn't enjoy» znači nisam uživao." }
+  ],
+  reading: {
+    title: "A strange Saturday",
+    text: [
+      "Last Saturday was strange. I [[planned|planirao]] to visit my cousin, but I didn't [[wake up|probuditi]] early. I missed the bus, so I didn't go.",
+      "In the afternoon, my friend called me: «Did you [[enjoy|uživati]] the concert?» I laughed. I didn't even know about a concert. We [[decided|odlučili]] to meet in the evening and we had a great time."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Šta je osoba planirala?", opts: ["Ići na koncert", "Posjetiti rođaka", "Raditi", "Spavati"], a: 1, why: "«I planned to visit my cousin»." },
+      { q: "Zašto nije otišla?", opts: ["Jer je propustila autobus", "Jer je bilo hladno", "Jer je bila bolesna", "Jer nije imala novca"], a: 0, why: "«I missed the bus, so I didn't go»." },
+      { q: "Šta su odlučili uvečer?", opts: ["Da odu na koncert", "Da se sretnu", "Da ostanu kod kuće", "Da putuju"], a: 1, why: "«We decided to meet in the evening»." }
+    ],
+    blanks: [
+      { pre: "I ", ans: "didn't", post: " go to the concert.", hint: "did + not", bs: "Nisam išao na koncert." },
+      { pre: "", ans: "Did", post: " you enjoy the film?", hint: "pomoćni glagol", bs: "Jesi li uživao u filmu?" },
+      { pre: "We ", ans: "didn't", post: " stay at home.", hint: "did + not", bs: "Nismo ostali kod kuće." }
+    ]
+  }
+},
+{
+  day: 17,
+  title: "Planovi: going to",
+  desc: "Kako se govori o planovima i namjerama.",
+  tag: "Budućnost · going to",
+  vocab: [
+    { en: "plan", bs: "planirati", pos: "glagol", ex: "We plan to travel in July.", exBs: "Planiramo putovati u julu." },
+    { en: "tomorrow", bs: "sutra", pos: "prilog", ex: "I am going to call him tomorrow.", exBs: "Sutra ću ga pozvati." },
+    { en: "next week", bs: "sljedeće sedmice", pos: "izraz", ex: "She is going to start a new job next week.", exBs: "Ona sljedeće sedmice počinje novi posao." },
+    { en: "holiday", bs: "odmor, godišnji", pos: "imenica", ex: "We are going to travel on holiday.", exBs: "Putovat ćemo na odmor." },
+    { en: "move", bs: "preseliti se", pos: "glagol", ex: "They are going to move to Tuzla.", exBs: "Oni se sele u Tuzlu." },
+    { en: "start", bs: "početi", pos: "glagol", ex: "He is going to start a course.", exBs: "On počinje kurs." },
+    { en: "meet", bs: "sresti se", pos: "glagol", ex: "We are going to meet at six.", exBs: "Srešćemo se u šest." },
+    { en: "soon", bs: "uskoro", pos: "prilog", ex: "She is going to call soon.", exBs: "Ona će uskoro nazvati." }
+  ],
+  grammar: {
+    title: "Going to za planove",
+    lead: "Kad imamo plan ili namjeru za budućnost, koristimo «going to» i osnovni oblik glagola. To je najčešći način da se govori o planovima.",
+    rule: "<strong>am / is / are + going to + glagol</strong>: I am going to travel. Odrično: I'm not going to travel. Pitanje: Are you going to travel?",
+    table: { head: ["Ko", "Potvrdno", "Odrično"], rows: [["I", "I am going to work.", "I'm not going to work."], ["you", "You are going to work.", "You aren't going to work."], ["he", "He is going to work.", "He isn't going to work."], ["she", "She is going to work.", "She isn't going to work."], ["we", "We are going to work.", "We aren't going to work."], ["they", "They are going to work.", "They aren't going to work."]] },
+    bullets: [
+      "«Going to» koristimo za <strong>planove</strong>: «I am going to visit my parents next week.»",
+      "Koristi se i kad vidimo da će se nešto desiti: «Look at the sky! It is going to rain.»",
+      "Iza «going to» glagol je u osnovnom obliku: «going to travel», ne «going to travelling»."
+    ],
+    examples: [
+      { en: "I am going to visit my parents next week.", bs: "Sljedeće sedmice ću posjetiti roditelje." },
+      { en: "They are going to move to Tuzla.", bs: "Oni se sele u Tuzlu." },
+      { en: "Look! It is going to rain.", bs: "Pogledaj! Padaće kiša." }
+    ]
+  },
+  blanks: [
+    { pre: "I am ", ans: "going", post: " to visit my parents.", hint: "going to", bs: "Posjetit ću svoje roditelje." },
+    { pre: "She is going to ", ans: "start", post: " a new job.", hint: "start", bs: "Ona počinje novi posao." },
+    { pre: "They are going to ", ans: "move", post: " to Tuzla.", hint: "move", bs: "Oni se sele u Tuzlu." },
+    { pre: "We ", ans: "are", post: " going to travel in July.", hint: "to be", bs: "Putovat ćemo u julu." },
+    { pre: "He is going to ", ans: "meet", post: " his friend.", hint: "meet", bs: "On će se sresti sa svojim prijateljem." },
+    { pre: "", ans: "Are", post: " you going to come tomorrow?", hint: "to be", bs: "Dolaziš li sutra?" }
+  ],
+  quiz: [
+    { q: "Kako se gradi «going to»?", opts: ["am / is / are + going to + glagol", "will + going + glagol", "do + going to + glagol", "going + glagol + -ing"], a: 0, why: "«Going to» traži glagol to be: I am going to work." },
+    { q: "Šta ide u rečenicu «She ___ going to call»?", opts: ["am", "is", "are", "be"], a: 1, why: "Uz «she» ide «is»: she is going to call." },
+    { q: "Koja rečenica govori o planu?", opts: ["I go to work every day.", "I am going to travel next week.", "I went to work yesterday.", "I am working now."], a: 1, why: "«Next week» i «going to» pokazuju plan." },
+    { q: "Šta znači «It is going to rain»?", opts: ["Pada kiša sada", "Padaće kiša", "Padala je kiša", "Neće padati kiša"], a: 1, why: "«Going to» ovdje najavljuje buduću radnju na osnovu znakova." },
+    { q: "Koja je rečenica tačna?", opts: ["I am going to travelling.", "I am going to travel.", "I going to travel.", "I am go to travel."], a: 1, why: "Iza «going to» ide osnovni oblik glagola." }
+  ],
+  reading: {
+    title: "Plans for the summer",
+    text: [
+      "This summer, my family is going to [[travel|putovati]] to the sea. We are going to [[stay|ostati]] in a small town for two weeks. My children are going to [[swim|plivati]] every day.",
+      "My wife is going to [[visit|posjetiti]] her sister, who lives near the coast. I am going to read a lot and maybe learn to [[cook|kuhati]] fish. We are going to come home in August."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Gdje će porodica putovati?", opts: ["U planine", "Na more", "U drugu državu", "Kod rođaka"], a: 1, why: "«my family is going to travel to the sea» — na more." },
+      { q: "Koliko će ostati?", opts: ["Dvije sedmice", "Dva dana", "Mjesec dana", "Sedmicu"], a: 0, why: "«for two weeks» — dvije sedmice." },
+      { q: "Šta će otac raditi?", opts: ["Plivati svaki dan", "Čitati i možda učiti kuhati ribu", "Raditi", "Voziti"], a: 1, why: "«I am going to read a lot and maybe learn to cook fish»." }
+    ],
+    blanks: [
+      { pre: "We are going to ", ans: "travel", post: " to the sea.", hint: "travel", bs: "Putovat ćemo na more." },
+      { pre: "She is ", ans: "going", post: " to visit her sister.", hint: "going to", bs: "Ona će posjetiti svoju sestru." },
+      { pre: "They are going to ", ans: "swim", post: " every day.", hint: "swim", bs: "Oni će plivati svaki dan." }
+    ]
+  }
+},
+{
+  day: 18,
+  title: "Budućnost sa will",
+  desc: "Predviđanja, obećanja i odluke na licu mjesta.",
+  tag: "Budućnost · will",
+  vocab: [
+    { en: "probably", bs: "vjerovatno", pos: "prilog", ex: "He will probably come later.", exBs: "On će vjerovatno doći kasnije." },
+    { en: "maybe", bs: "možda", pos: "prilog", ex: "Maybe she will call.", exBs: "Možda će nazvati." },
+    { en: "hope", bs: "nadati se", pos: "glagol", ex: "I hope you will like it.", exBs: "Nadam se da će ti se svidjeti." },
+    { en: "later", bs: "kasnije", pos: "prilog", ex: "I will do it later.", exBs: "Uradit ću to kasnije." },
+    { en: "promise", bs: "obećati", pos: "glagol", ex: "I promise I will help.", exBs: "Obećavam da ću pomoći." },
+    { en: "future", bs: "budućnost", pos: "imenica", ex: "Nobody knows the future.", exBs: "Niko ne zna budućnost." },
+    { en: "sure", bs: "siguran", pos: "pridjev", ex: "I am sure he will pass the exam.", exBs: "Siguran sam da će položiti ispit." },
+    { en: "decide", bs: "odlučiti", pos: "glagol", ex: "We will decide tomorrow.", exBs: "Odlučit ćemo sutra." }
+  ],
+  grammar: {
+    title: "Will za budućnost",
+    lead: "«Will» koristimo za predviđanja, obećanja i odluke koje donosimo odmah, u trenutku govora. Iza njega glagol je uvijek u osnovnom obliku.",
+    rule: "<strong>will + glagol</strong> (I will help) · Odrično: <strong>won't</strong> (will not) · Pitanje: <strong>Will</strong> + ko + glagol? · Kratko: I'll, you'll, he'll.",
+    table: { head: ["Vrsta", "Primjer", "Značenje"], rows: [["Predviđanje", "It will rain tomorrow.", "Padaće kiša sutra."], ["Obećanje", "I will call you.", "Nazvat ću te."], ["Odluka sada", "I'll open the window.", "Otvoriću prozor."], ["Odrično", "He won't come.", "On neće doći."], ["Pitanje", "Will you help me?", "Hoćeš li mi pomoći?"], ["Kratki odgovor", "Yes, I will. / No, I won't.", "Hoću. / Neću."]] },
+    bullets: [
+      "Iza <strong>will</strong> nema «to» i nema -s: «she will come», ne «she wills to come».",
+      "«Will» je isti za sve osobe: I will, he will, they will.",
+      "Za planove je bolje <strong>going to</strong>, a za predviđanja i obećanja <strong>will</strong>: «I'm going to travel in July» (plan), «I think it will rain» (predviđanje)."
+    ],
+    examples: [
+      { en: "I will call you later.", bs: "Nazvat ću te kasnije." },
+      { en: "It will rain tomorrow.", bs: "Sutra će padati kiša." },
+      { en: "Will you help me?", bs: "Hoćeš li mi pomoći?" }
+    ]
+  },
+  blanks: [
+    { pre: "I ", ans: "will", post: " call you later.", hint: "will", bs: "Nazvat ću te kasnije." },
+    { pre: "It ", ans: "will", post: " rain tomorrow.", hint: "will", bs: "Sutra će padati kiša." },
+    { pre: "He ", ans: "won't", post: " come tonight.", hint: "will + not", bs: "On neće doći večeras." },
+    { pre: "", ans: "Will", post: " you help me, please?", hint: "will", bs: "Hoćeš li mi pomoći, molim te?" },
+    { pre: "I promise I ", ans: "will", post: " be there.", hint: "will", bs: "Obećavam da ću biti tamo." },
+    { pre: "We ", ans: "will", post: " decide tomorrow.", hint: "will", bs: "Odlučit ćemo sutra." }
+  ],
+  quiz: [
+    { q: "Kako se gradi budućnost sa «will»?", opts: ["will + glagol", "will + to + glagol", "will + glagol + -ing", "am will + glagol"], a: 0, why: "Iza «will» ide osnovni oblik glagola, bez «to»." },
+    { q: "Koji je odrični oblik od «will»?", opts: ["will not", "won't", "don't will", "not will"], a: 1, why: "«Will not» se skraćuje u «won't»." },
+    { q: "Koja rečenica je obećanje?", opts: ["I will call you.", "I called you.", "I am calling you.", "I call you every day."], a: 0, why: "«I will call you» je obećanje za budućnost." },
+    { q: "Šta ide u rečenicu «She ___ come tomorrow»?", opts: ["will", "wills", "is will", "will to"], a: 0, why: "«Will» je isti za sve osobe i ne dobija -s." },
+    { q: "Šta znači «I think it will rain»?", opts: ["Mislim da pada kiša", "Mislim da će padati kiša", "Mislim da je padala kiša", "Znam da neće padati"], a: 1, why: "«Will rain» je predviđanje za budućnost." }
+  ],
+  reading: {
+    title: "Next year",
+    text: [
+      "Next year will be different for Amina. She will [[finish|završiti]] school in June and she will [[probably|vjerovatno]] move to Sarajevo. She hopes she will [[find|naći]] a good job there.",
+      "Her parents are a little worried, but they [[promise|obećavaju]] they will help her. «We will [[visit|posjetiti]] you every month,» her mother says. Amina smiles: the [[future|budućnost]] looks bright."
+    ],
+    gloss: [],
+    qs: [
+      { q: "Kada će Amina završiti školu?", opts: ["U junu", "U julu", "U septembru", "U maju"], a: 0, why: "«She will finish school in June» — u junu." },
+      { q: "Gdje će se vjerovatno preseliti?", opts: ["U Tuzlu", "U Sarajevo", "U Mostar", "U inostranstvo"], a: 1, why: "«she will probably move to Sarajevo»." },
+      { q: "Šta obećavaju roditelji?", opts: ["Da će je posjećivati svaki mjesec", "Da će joj kupiti stan", "Da će doći svaki dan", "Da će joj naći posao"], a: 0, why: "«We will visit you every month» — posjećivat će je svaki mjesec." }
+    ],
+    blanks: [
+      { pre: "She ", ans: "will", post: " finish school in June.", hint: "will", bs: "Ona će završiti školu u junu." },
+      { pre: "They ", ans: "will", post: " help her.", hint: "will", bs: "Oni će joj pomoći." },
+      { pre: "She hopes she ", ans: "will", post: " find a job.", hint: "will", bs: "Nada se da će naći posao." }
+    ]
+  }
+}
+);
+/* ============================================================
+   Engleski u 18 dana — logika aplikacije
+   ============================================================ */
+const KEY = "engleski18.v1";
+const DEFAULT_STATE = { xp: 0, streak: 0, lastStudy: null, days: {}, examBest: null };
+let state = loadState();
+
+const STAGES = [
+  { id: "vocab", name: "Rječnik", mins: 6 },
+  { id: "grammar", name: "Gramatika", mins: 7 },
+  { id: "blanks", name: "Dopuni", mins: 6 },
+  { id: "quiz", name: "Provjera", mins: 5 },
+  { id: "reading", name: "Čitanje", mins: 8 }
+];
+
+const ICONS = {
+  check: '<path d="M20 6 9 17l-5-5"/>',
+  x: '<path d="M18 6 6 18M6 6l12 12"/>',
+  arrowR: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  arrowL: '<path d="M19 12H5M11 18l-6-6 6-6"/>',
+  speaker: '<path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.6 9.2a4 4 0 0 1 0 5.6"/><path d="M18.2 6.6a8 8 0 0 1 0 10.8"/>',
+  star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/>',
+  bulb: '<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',
+  book: '<path d="M4 4h6a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5H4z"/><path d="M20 4h-6a3 3 0 0 0-3 3v13a2.5 2.5 0 0 1 2.5-2.5H20z"/>',
+  cards: '<rect x="3" y="7" width="12" height="14" rx="2"/><rect x="9" y="3" width="12" height="14" rx="2"/>',
+  list: '<path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>',
+  refresh: '<path d="M3 12a9 9 0 0 1 15.3-6.4L21 8M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.3 6.4L3 16M3 21v-5h5"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4"/>'
+};
+
+function ico(name, size, cls) {
+  const s = size || 18;
+  return '<svg class="' + (cls || "") + '" width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + "</svg>";
+}
+const starFill = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + ICONS.star + "</svg>";
+
+/* ---------- storage ---------- */
+function loadState() {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    const p = JSON.parse(raw);
+    return Object.assign(JSON.parse(JSON.stringify(DEFAULT_STATE)), p, { days: p.days || {} });
+  } catch (e) {
+    return JSON.parse(JSON.stringify(DEFAULT_STATE));
+  }
+}
+function saveState() {
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+}
+function syncStats() {
+  const a = document.getElementById("statXp");
+  const b = document.getElementById("statStreak");
+  if (a) a.textContent = String(state.xp);
+  if (b) b.textContent = String(state.streak);
+}
+function addXp(n) {
+  state.xp += n;
+  saveState();
+  syncStats();
+}
+
+/* ---------- dates ---------- */
+function dstr(d) {
+  const t = new Date((d || new Date()).getTime() - new Date().getTimezoneOffset() * 60000);
+  return t.toISOString().slice(0, 10);
+}
+function touchStreak() {
+  const today = dstr();
+  if (state.lastStudy === today) return;
+  const y = new Date(Date.now() - 86400000);
+  state.streak = state.lastStudy === dstr(y) ? state.streak + 1 : 1;
+  state.lastStudy = today;
+}
+
+/* ---------- text helpers ---------- */
+function normalize(s) {
+  return String(s).toLowerCase().normalize("NFC")
+    .replace(/[.,;:!?¡¿"«»“”()]/g, "")
+    .replace(/\s+/g, " ").trim();
+}
+function deacc(s) {
+  return normalize(s).replace(/['\u2019`\u00b4]/g, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+function speak(text) {
+  try {
+    if (!("speechSynthesis" in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(plain(text).replace(/\s+/g, " "));
+    u.lang = "en-US";
+    u.rate = 0.9;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+/* ---------- bosnian gloss on hard words ---------- */
+function plain(s) {
+  return String(s).replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$1");
+}
+function glossify(s) {
+  return String(s).replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, function (_, w, t) {
+    return '<button type="button" class="gl" data-bs="' + t + '">' + w + "</button>";
+  });
+}
+document.addEventListener("click", function (ev) {
+  const gl = ev.target && ev.target.closest ? ev.target.closest(".gl") : null;
+  document.querySelectorAll(".gl.open").forEach(function (n) { if (n !== gl) n.classList.remove("open"); });
+  if (gl) gl.classList.toggle("open");
+});
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  if (!t) return;
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(function () { t.classList.remove("show"); }, 2200);
+}
+function confetti() {
+  const wrap = document.createElement("div");
+  wrap.className = "confetti";
+  const colors = ["#1d4e6f", "#0d6a63", "#b07d0a", "#3f7fa6", "#3c7427", "#e0b46a"];
+  for (let i = 0; i < 70; i++) {
+    const p = document.createElement("i");
+    p.style.left = Math.random() * 100 + "%";
+    p.style.background = colors[Math.floor(Math.random() * colors.length)];
+    p.style.animationDuration = 2.2 + Math.random() * 1.8 + "s";
+    p.style.animationDelay = Math.random() * 0.6 + "s";
+    p.style.transform = "rotate(" + Math.random() * 360 + "deg)";
+    p.style.opacity = String(0.7 + Math.random() * 0.3);
+    wrap.appendChild(p);
+  }
+  document.body.appendChild(wrap);
+  setTimeout(function () { wrap.remove(); }, 4600);
+}
+
+/* ---------- progress helpers ---------- */
+function lessonRecord(day) { return state.days[day] || null; }
+function isDone(day) { const r = lessonRecord(day); return !!(r && r.done); }
+function nextLesson() {
+  for (let i = 0; i < LESSONS.length; i++) if (!isDone(LESSONS[i].day)) return LESSONS[i];
+  return null;
+}
+function completedCount() { return LESSONS.filter(function (l) { return isDone(l.day); }).length; }
+function avgScore() {
+  const recs = LESSONS.map(function (l) { return lessonRecord(l.day); }).filter(function (r) { return r && r.done; });
+  if (!recs.length) return 0;
+  return Math.round(recs.reduce(function (a, r) { return a + (r.pct || 0); }, 0) / recs.length);
+}
+function starsFor(pct) { return pct >= 90 ? 3 : pct >= 65 ? 2 : 1; }
+
+/* ============================================================
+   HOME
+   ============================================================ */
+function renderHome() {
+  const next = nextLesson();
+  const doneCount = completedCount();
+  const avg = avgScore();
+  const totalMins = LESSONS.reduce(function (a) { return a + 30; }, 0);
+  const todayCard = next
+    ? '<div class="today"><button class="btn btn-primary" id="startToday">' + ico("arrowR", 16) + " Počni dan " + next.day + "</button>" +
+      '<span class="chip terra">' + next.tag + "</span></div>"
+    : '<div class="today"><button class="btn btn-primary" id="startExam">' + ico("target", 16) + " Završni ispit</button>" +
+      '<button class="btn btn-ghost" id="reviewFirst">Ponovi od dana 1</button></div>';
+
+  const heroTitle = next
+    ? "Engleski od početka do sigurnosti, u 18 dana."
+    : "Završio si svih 18 lekcija. Sada slijedi završni ispit.";
+  const heroSub = next
+    ? "Trideset minuta dnevno. Svaka lekcija miješa riječi, gramatiku, vježbe i kratak tekst na engleskom. Tvoj sljedeći korak je dan " + next.day + "."
+    : "Možeš ponoviti bilo koju lekciju za više zvjezdica ili provjeriti sve naučeno kroz dvadeset izmiješanih pitanja.";
+
+  const cards = LESSONS.map(function (l) {
+    const rec = lessonRecord(l.day);
+    const done = isDone(l.day);
+    const isNext = next && next.day === l.day;
+    const stars = rec ? rec.stars || 0 : 0;
+    let starHtml = "";
+    for (let i = 0; i < 3; i++) starHtml += '<span style="color:' + (i < stars ? "var(--gold)" : "var(--offset-2)") + '">' + starFill + "</span>";
+    const status = done
+      ? '<span class="lc-status done">' + (rec.pct || 0) + "% · završeno</span>"
+      : isNext ? '<span class="chip terra">Sljedeće</span>' : '<span class="lc-status">Nije početo</span>';
+    return '<button class="lcard ' + (done ? "done" : "") + " " + (isNext ? "next" : "") + '" data-day="' + l.day + '">' +
+      '<div class="lcard-top"><span class="lc-day">Dan ' + l.day + '</span><span class="chip ' + (done ? "ok" : "teal") + '">' + l.tag + "</span></div>" +
+      "<h3>" + l.title + "</h3>" +
+      '<p class="lc-desc">' + l.desc + "</p>" +
+      '<div class="lcard-foot"><div class="stars">' + starHtml + "</div>" + status + "</div>" +
+      "</button>";
+  }).join("");
+
+  document.getElementById("main").innerHTML =
+    '<section class="hero"><div class="hero-deco" aria-hidden="true">' +
+      '<svg viewBox="0 0 200 200" width="320" height="320" fill="none"><circle cx="100" cy="100" r="86" stroke="#a5bed1" stroke-width="1.5"/><circle cx="100" cy="100" r="62" stroke="#83a8c2" stroke-width="1"/><path d="M30 140h140" stroke="#5d87a5" stroke-width="2"/><circle cx="100" cy="72" r="20" fill="#c2d6e4"/></svg>' +
+    "</div>" +
+    '<div class="hero-inner">' +
+      '<span class="eyebrow">Interaktivni kurs · 18 lekcija</span>' +
+      "<h1>" + heroTitle + "</h1>" +
+      "<p>" + heroSub + "</p>" +
+      todayCard +
+    "</div></section>" +
+
+    '<div class="stats-row">' +
+      '<div class="statcard"><span class="n">' + state.streak + '</span><span class="l">Niz dana</span></div>' +
+      '<div class="statcard"><span class="n">' + state.xp + '</span><span class="l">Bodovi XP</span></div>' +
+      '<div class="statcard"><span class="n">' + doneCount + "/" + LESSONS.length + '</span><span class="l">Lekcije</span></div>' +
+      '<div class="statcard"><span class="n">' + (doneCount ? avg + "%" : "—") + '</span><span class="l">Prosječna tačnost</span></div>' +
+    "</div>" +
+
+    '<div class="section-head"><div><h2>Plan kursa</h2><p>Sadašnjost, prošlost i budućnost, redom kojim se najlakše uče.</p></div>' +
+      '<span class="chip">' + totalMins + " min ukupno</span></div>" +
+    '<div class="grid-lessons">' + cards + "</div>" +
+
+    '<div class="exam-banner"><div><h3>Završni ispit</h3><p>Dvadeset gramatičkih pitanja iz svih lekcija. Idealno kad prođe nekoliko sedmica.</p></div>' +
+      '<button class="btn btn-ghost" id="startExam2">' + ico("target", 16) + " Počni ispit" + "</button></div>";
+
+  const st = document.getElementById("startToday");
+  if (st) st.addEventListener("click", function () { openLesson(next.day); });
+  const ex1 = document.getElementById("startExam");
+  if (ex1) ex1.addEventListener("click", startExam);
+  const ex2 = document.getElementById("startExam2");
+  if (ex2) ex2.addEventListener("click", startExam);
+  const rf = document.getElementById("reviewFirst");
+  if (rf) rf.addEventListener("click", function () { openLesson(1); });
+  document.querySelectorAll(".lcard").forEach(function (card) {
+    card.addEventListener("click", function () { openLesson(Number(card.dataset.day)); });
+  });
+  syncStats();
+  window.scrollTo(0, 0);
+}
+
+/* ============================================================
+   LESSON SHELL
+   ============================================================ */
+let run = null;
+
+function openLesson(day) {
+  const lesson = LESSONS.find(function (l) { return l.day === day; });
+  if (!lesson) return;
+  run = {
+    mode: "lesson",
+    lesson: lesson,
+    stage: 0,
+    vocabIdx: 0,
+    flipped: false,
+    blanks: {},
+    quiz: { i: 0, answers: {} },
+    read: { answers: {}, blanks: {} },
+    xpStart: state.xp
+  };
+  renderLesson();
+}
+
+function renderLesson() {
+  const l = run.lesson;
+  const st = run.stage;
+  const pills = STAGES.map(function (s, i) {
+    const cls = i === st ? "active" : i < st ? "complete" : "";
+    const dot = i < st ? ico("check", 11) : String(i + 1);
+    return '<button class="steppill ' + cls + '" data-stage="' + i + '"><span class="dot">' + dot + "</span>" + s.name + "</button>";
+  }).join("");
+
+  const nextLabel = st === STAGES.length - 1 ? "Završi lekciju" : "Nastavi";
+
+  document.getElementById("main").innerHTML =
+    '<div class="lesson-top"><button class="back" id="backHome">' + ico("arrowL", 16) + " Plan kursa</button></div>" +
+    '<div class="lesson-title"><div><span class="chip terra">Dan ' + l.day + " · " + l.tag + "</span>" +
+      "<h1>" + l.title + "</h1><p>" + l.desc + "</p></div>" +
+      '<span class="chip">' + ico("clock", 13) + " 30 min</span></div>" +
+    '<div class="stepper">' + pills + "</div>" +
+    '<div class="progressline"><span style="width:' + Math.round((st / STAGES.length) * 100) + '%"></span></div>' +
+    '<section class="stage" id="stage"></section>' +
+    '<div class="footer-nav"><button class="btn btn-ghost" id="prevBtn">' + ico("arrowL", 16) + " " + (st === 0 ? "Izlaz" : "Nazad") + "</button>" +
+      '<div class="right"><span class="tally" id="tally"></span>' +
+      '<button class="btn btn-primary" id="nextBtn">' + nextLabel + " " + ico("arrowR", 16) + "</button></div></div>";
+
+  document.getElementById("backHome").addEventListener("click", function () {
+    run = null;
+    renderHome();
+  });
+  document.getElementById("prevBtn").addEventListener("click", function () {
+    if (run.stage === 0) { run = null; renderHome(); }
+    else { run.stage--; renderLesson(); }
+  });
+  document.getElementById("nextBtn").addEventListener("click", function () {
+    if (run.stage === STAGES.length - 1) finishLesson();
+    else { run.stage++; renderLesson(); }
+  });
+  document.querySelectorAll(".steppill").forEach(function (p) {
+    p.addEventListener("click", function () { run.stage = Number(p.dataset.stage); renderLesson(); });
+  });
+
+  renderStage();
+  syncStats();
+  window.scrollTo(0, 0);
+}
+
+function renderStage() {
+  const id = STAGES[run.stage].id;
+  if (id === "vocab") renderVocab();
+  if (id === "grammar") renderGrammar();
+  if (id === "blanks") renderBlanksStage();
+  if (id === "quiz") renderQuizStage();
+  if (id === "reading") renderReadingStage();
+}
+
+function stageHead(title, sub, badge) {
+  return '<div class="stage-head"><div><h2>' + title + "</h2><p>" + sub + "</p></div>" +
+    (badge ? '<span class="chip gold">' + badge + "</span>" : "") + "</div>";
+}
+
+/* ============================================================
+   STAGE 1 — VOCABULARY
+   ============================================================ */
+function renderVocab() {
+  const v = run.lesson.vocab;
+  const i = run.vocabIdx;
+  const w = v[i];
+  const body =
+    '<div class="vocab-wrap">' +
+      '<div class="cardcount">Kartica ' + (i + 1) + " od " + v.length + "</div>" +
+      '<button class="flashcard ' + (run.flipped ? "flipped" : "") + '" id="flash" aria-label="Okreni karticu: ' + w.es + '">' +
+        '<div class="flash-inner">' +
+          '<div class="face"><span class="pos">' + (w.pos || "riječ") + '</span><span class="word">' + w.en + "</span>" +
+            '<span class="hint-tap">Dodirni za značenje</span></div>' +
+          '<div class="face back"><span class="trans">' + w.bs + "</span>" +
+            '<span class="ex"><strong>' + w.ex + "</strong></span>" +
+            '<span class="ex">' + w.exBs + "</span></div>" +
+        "</div></button>" +
+      '<div class="vocab-nav">' +
+        '<button class="btn btn-ghost btn-sm" id="vPrev"' + (i === 0 ? " disabled" : "") + ">" + ico("arrowL", 15) + " Nazad</button>" +
+        '<button class="spk" id="vSay" aria-label="Poslušaj izgovor">' + ico("speaker", 16) + "</button>" +
+        '<button class="btn btn-ghost btn-sm" id="vNext"' + (i === v.length - 1 ? " disabled" : "") + ">Dalje " + ico("arrowR", 15) + "</button>" +
+      "</div>" +
+      '<p style="font-size:var(--text-xs);color:var(--faint);text-align:center;max-width:44ch">Osam riječi po lekciji. Okreni karticu, poslušaj rečenicu i nastavi kad ti sve bude jasno.</p>' +
+    "</div>";
+
+  document.getElementById("stage").innerHTML =
+    stageHead("Rječnik", "Riječi koje ti trebaju za današnju gramatiku i tekst.", v.length + " riječi") + body;
+
+  document.getElementById("flash").addEventListener("click", function () {
+    run.flipped = !run.flipped;
+    renderVocab();
+  });
+  document.getElementById("vSay").addEventListener("click", function (e) {
+    e.stopPropagation();
+    speak(w.en + ". " + w.ex);
+  });
+  const p = document.getElementById("vPrev");
+  const n = document.getElementById("vNext");
+  if (p) p.addEventListener("click", function () { run.vocabIdx = Math.max(0, i - 1); run.flipped = false; renderVocab(); });
+  if (n) n.addEventListener("click", function () { run.vocabIdx = Math.min(v.length - 1, i + 1); run.flipped = false; renderVocab(); });
+  document.getElementById("tally").textContent = "Rječnik " + (i + 1) + "/" + v.length;
+}
+
+/* ============================================================
+   STAGE 2 — GRAMMAR
+   ============================================================ */
+function renderGrammar() {
+  const g = run.lesson.grammar;
+  const head = g.table.head;
+  const rows = g.table.rows.map(function (r) {
+    return "<tr>" + r.map(function (c, idx) {
+      return idx === 0 ? "<td>" + c + "</td>" : "<td><strong>" + c + "</strong></td>";
+    }).join("") + "</tr>";
+  }).join("");
+
+  const bullets = g.bullets.map(function (b) { return "<li>" + b + "</li>"; }).join("");
+  const examples = g.examples.map(function (e, i) {
+    return '<div class="example"><div class="ex-text"><span class="es">' + e.en + '</span><span class="en">' + e.bs + "</span></div>" +
+      '<button class="spk sm" data-say="' + i + '" aria-label="Poslušaj primjer">' + ico("speaker", 15) + "</button></div>";
+  }).join("");
+
+  document.getElementById("stage").innerHTML =
+    stageHead("Gramatika", "Pravilo, tabela i primjeri sa zvukom. Uzmi vremena ovdje.", "5 min") +
+    '<div class="grammar-card card">' +
+      "<h3>" + g.title + "</h3>" +
+      "<p>" + g.lead + "</p>" +
+      '<div class="rule-box">' + g.rule + "</div>" +
+      '<div style="overflow-x:auto"><table class="conj"><thead><tr>' + head.map(function (h) { return "<th>" + h + "</th>"; }).join("") + "</tr></thead><tbody>" + rows + "</tbody></table></div>" +
+      '<ul class="bullets">' + bullets + "</ul>" +
+      '<div><div class="subhead">Primjeri <span>dodirni zvučnik</span></div><div class="examples">' + examples + "</div></div>" +
+    "</div>" +
+    '<p style="font-size:var(--text-sm);color:var(--muted);margin-top:var(--space-4)">Kad ti sve bude jasno, nastavi na vježbe.</p>';
+
+  document.querySelectorAll("[data-say]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      speak(g.examples[Number(b.dataset.say)].en);
+    });
+  });
+  document.getElementById("tally").textContent = "";
+}
+
+/* ============================================================
+   BLANKS ENGINE
+   ============================================================ */
+function blankHTML(item, i, key) {
+  const w = Math.min(280, Math.max(120, item.ans.length * 10.5 + 34));
+  return '<div class="blank-item" data-i="' + i + '">' +
+    '<div class="blank-row"><div class="sentence">' + item.pre +
+      '<input class="blank-input" id="' + key + i + '" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" style="--w:' + w + 'px" aria-label="Odgovor ' + (i + 1) + '">' +
+      item.post + ' <span class="blank-hint">(' + item.hint + ")</span></div>" +
+    '<button class="btn btn-ghost btn-sm check" data-i="' + i + '">Provjeri</button></div>' +
+    '<div class="blank-feedback" id="' + key + "f" + i + '" aria-live="polite"></div></div>';
+}
+
+function gradeBlank(val, ans) {
+  if (!val || !val.trim()) return "empty";
+  if (normalize(val) === normalize(ans)) return "ok";
+  if (deacc(val) === deacc(ans)) return "almost";
+  return "wrong";
+}
+
+function blankFeedback(item, status) {
+  const tr = '<span class="tr">' + (item.bs || "") + "</span>";
+  if (status === "ok") return { cls: "ok", html: ico("check", 16) + '<span><strong>Tačno!</strong> ' + tr + "</span>" };
+  if (status === "almost") return { cls: "almost", html: ico("bulb", 16) + '<span><strong>Tačno, ali pazi na pravopis:</strong> «' + item.ans + "». " + tr + "</span>" };
+  if (status === "empty") return { cls: "bad", html: ico("x", 16) + '<span><strong>Upiši odgovor.</strong> ' + tr + "</span>" };
+  return { cls: "bad", html: ico("x", 16) + '<span><strong>Tačan odgovor je «' + item.ans + '».</strong> ' + tr + "</span>" };
+}
+
+function setupBlanks(container, items, key, store, onGraded) {
+  container.querySelectorAll(".blank-item").forEach(function (node) {
+    const i = Number(node.dataset.i);
+    const input = node.querySelector("input");
+    const btn = node.querySelector(".check");
+    const fb = node.querySelector(".blank-feedback");
+    function check() {
+      if (node.dataset.graded) return;
+      const status = gradeBlank(input.value, items[i].ans);
+      if (status === "empty") {
+        fb.className = "blank-feedback show bad";
+        fb.innerHTML = blankFeedback(items[i], "empty").html;
+        input.focus();
+        return;
+      }
+      node.dataset.graded = "1";
+      const r = blankFeedback(items[i], status);
+      const good = status === "ok" || status === "almost";
+      node.classList.add(status === "ok" ? "correct" : status === "almost" ? "almost" : "wrong");
+      fb.className = "blank-feedback show " + r.cls;
+      fb.innerHTML = r.html;
+      input.disabled = true;
+      btn.style.display = "none";
+      store[i] = { status: status, correct: good };
+      if (good) addXp(5);
+      if (onGraded) onGraded();
+    }
+    btn.addEventListener("click", check);
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); check(); }
+    });
+  });
+}
+
+function scoreOf(store, total) {
+  let c = 0;
+  for (let k in store) if (store[k] && store[k].correct) c++;
+  return c + "/" + total;
+}
+function countCorrect(store) {
+  let c = 0;
+  for (let k in store) {
+    const v = store[k];
+    if (v === true || (v && v.correct)) c++;
+  }
+  return c;
+}
+
+/* ============================================================
+   STAGE 3 — FILL IN THE BLANKS
+   ============================================================ */
+function renderBlanksStage() {
+  const items = run.lesson.blanks;
+  document.getElementById("stage").innerHTML =
+    stageHead("Dopuni rečenicu", "Upiši glagol u ispravnom obliku. Pritisni Enter ili Provjeri.", items.length + " rečenica") +
+    '<div class="blanks" id="blanksBox">' + items.map(function (b, i) { return blankHTML(b, i, "bk"); }).join("") + "</div>" +
+    '<div style="display:flex;gap:var(--space-3);align-items:center;margin-top:var(--space-4);flex-wrap:wrap">' +
+      '<button class="btn btn-ghost btn-sm" id="checkAll">Provjeri sve</button>' +
+      '<span class="tally" id="blankTally">0 od ' + items.length + " tačnih</span></div>";
+
+  function refresh() {
+    const el = document.getElementById("blankTally");
+    if (el) el.textContent = countCorrect(run.blanks) + " od " + items.length + " tačnih";
+    const t = document.getElementById("tally");
+    if (t) t.textContent = countCorrect(run.blanks) + "/" + items.length;
+  }
+  setupBlanks(document.getElementById("blanksBox"), items, "bk", run.blanks, refresh);
+  document.getElementById("checkAll").addEventListener("click", function () {
+    document.querySelectorAll("#blanksBox .blank-item").forEach(function (n) {
+      if (!n.dataset.graded) {
+        const inp = n.querySelector("input");
+        if (inp.value.trim()) n.querySelector(".check").click();
+      }
+    });
+    refresh();
+    showToast("Pogledaj označene odgovore");
+  });
+  refresh();
+}
+
+/* ============================================================
+   QUIZ CARD (shared)
+   ============================================================ */
+function qcardHTML(q, i, total, stateArr) {
+  const dots = stateArr.map(function (s) {
+    return '<span class="' + (s === true ? "ok" : s === false ? "no" : s === "on" ? "on" : "") + '"></span>';
+  }).join("");
+  return '<div class="quiz-card card"><div class="quiz-meta"><span>Pitanje ' + (i + 1) + " od " + total + '</span><div class="dots">' + dots + "</div></div>" +
+    '<div class="qtext">' + q.q + "</div>" +
+    '<div class="opts" id="optsBox">' + q.opts.map(function (o, k) {
+      return '<button class="opt" data-k="' + k + '"><span class="key">' + "ABCD"[k] + "</span><span>" + o + "</span></button>";
+    }).join("") + "</div>" +
+    '<div class="explain" id="explain"></div>' +
+    '<div id="qfoot"></div></div>';
+}
+
+function bindQCard(container, q, onAnswer, onNext, nextLabel) {
+  const optsBox = container.querySelector("#optsBox");
+  const explain = container.querySelector("#explain");
+  const foot = container.querySelector("#qfoot");
+  optsBox.querySelectorAll(".opt").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const k = Number(btn.dataset.k);
+      const correct = k === q.a;
+      optsBox.querySelectorAll(".opt").forEach(function (b) {
+        b.disabled = true;
+        const idx = Number(b.dataset.k);
+        if (idx === q.a) b.classList.add("correct");
+        else if (idx === k) b.classList.add("wrong");
+        else b.classList.add("dim");
+      });
+      explain.className = "explain show";
+      explain.innerHTML = ico(correct ? "check" : "bulb", 16) + "<span><strong>" + (correct ? "Tačno. " : "Pazi: ") + "</strong>" + q.why + "</span>";
+      if (correct) addXp(5);
+      onAnswer(correct);
+      foot.innerHTML = '<button class="btn btn-primary" id="qnext">' + (nextLabel || "Dalje") + " " + ico("arrowR", 16) + "</button>";
+      document.getElementById("qnext").addEventListener("click", onNext);
+    });
+  });
+}
+
+/* ============================================================
+   STAGE 4 — GRAMMAR QUIZ
+   ============================================================ */
+function renderQuizStage() {
+  const qs = run.lesson.quiz;
+  const i = run.quiz.i;
+  const q = qs[i];
+  const stateArr = qs.map(function (_, k) {
+    if (k < i) return run.quiz.answers[k] === true;
+    if (k === i) return "on";
+    return null;
+  });
+
+  document.getElementById("stage").innerHTML =
+    stageHead("Provjera gramatike", "Pet pitanja o današnjem pravilu.", "5 pitanja") +
+    '<div id="quizBox">' + qcardHTML(q, i, qs.length, stateArr) + "</div>" +
+    '<p style="font-size:var(--text-sm);color:var(--muted);margin-top:var(--space-4)">Svaki tačan odgovor nosi bodove. Pročitaj objašnjenje: tu je pravo učenje.</p>';
+
+  bindQCard(document.getElementById("quizBox"), q,
+    function (correct) {
+      run.quiz.answers[i] = correct;
+      const t = document.getElementById("tally");
+      if (t) t.textContent = countCorrect(run.quiz.answers) + "/" + qs.length;
+    },
+    function () {
+      if (i === qs.length - 1) { run.stage = 4; renderLesson(); }
+      else { run.quiz.i = i + 1; renderQuizStage(); }
+    },
+    i === qs.length - 1 ? "Idi na tekst" : "Dalje"
+  );
+  const t = document.getElementById("tally");
+  if (t) t.textContent = countCorrect(run.quiz.answers) + "/" + qs.length;
+}
+
+/* ============================================================
+   STAGE 5 — READING
+   ============================================================ */
+function renderReadingStage() {
+  const r = run.lesson.reading;
+  const paras = r.text.map(function (p) { return "<p>" + glossify(p) + "</p>"; }).join("");
+  const gloss = (r.gloss && r.gloss.length) ? '<div class="gloss"><span class="gl-hint">Riječi iz teksta: dodirni podvučenu riječ za prijevod.</span></div>' : "";
+  const qs = r.qs.map(function (q, i) {
+    return '<div class="read-q" data-i="' + i + '"><div class="qtext">' + (i + 1) + ". " + q.q + "</div>" +
+      '<div class="opts">' + q.opts.map(function (o, k) {
+        return '<button class="opt" data-k="' + k + '"><span class="key">' + "ABCD"[k] + "</span><span>" + o + "</span></button>";
+      }).join("") + "</div>" +
+      '<div class="explain"></div></div>';
+  }).join("");
+
+  document.getElementById("stage").innerHTML =
+    stageHead("Čitanje", "Pročitaj tekst na engleskom, odgovori i dopuni rečenice.", "8 min") +
+    '<div class="reading">' +
+      '<div class="read-card"><h3>' + r.title + "</h3>" +
+        '<div class="read-text">' + paras + "</div>" +
+        gloss +
+        '<div class="read-tools"><button class="btn btn-ghost btn-sm" id="readSay">' + ico("speaker", 15) + " Poslušaj tekst</button>" +
+        '<span style="font-size:var(--text-xs);color:var(--faint)">Bez žurbe: prvo razumij, pa odgovori.</span></div>' +
+      "</div>" +
+      '<div><div class="subhead">Razumijevanje <span>tri pitanja</span></div><div style="display:flex;flex-direction:column;gap:var(--space-3)">' + qs + "</div></div>" +
+      '<div><div class="subhead">Dopuni tekst <span>tri rečenice</span></div><div class="blanks" id="readBlanks">' +
+        r.blanks.map(function (b, i) { return blankHTML(b, i, "rb"); }).join("") + "</div></div>" +
+    "</div>";
+
+  document.getElementById("readSay").addEventListener("click", function () { speak(r.text.join(" ")); });
+
+  document.querySelectorAll(".read-q").forEach(function (node) {
+    const i = Number(node.dataset.i);
+    const q = r.qs[i];
+    const ex = node.querySelector(".explain");
+    node.querySelectorAll(".opt").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const k = Number(btn.dataset.k);
+        node.querySelectorAll(".opt").forEach(function (b) {
+          b.disabled = true;
+          const idx = Number(b.dataset.k);
+          if (idx === q.a) b.classList.add("correct");
+          else if (idx === k) b.classList.add("wrong");
+          else b.classList.add("dim");
+        });
+        const ok = k === q.a;
+        ex.className = "explain show";
+        ex.innerHTML = ico(ok ? "check" : "bulb", 16) + "<span><strong>" + (ok ? "Tačno. " : "Pazi: ") + "</strong>" + q.why + "</span>";
+        run.read.answers[i] = { correct: ok };
+        if (ok) addXp(5);
+        updateReadTally();
+      });
+    });
+  });
+
+  setupBlanks(document.getElementById("readBlanks"), r.blanks, "rb", run.read.blanks, updateReadTally);
+  updateReadTally();
+}
+
+function updateReadTally() {
+  const r = run.lesson.reading;
+  const t = document.getElementById("tally");
+  if (!t) return;
+  const qc = countCorrect(run.read.answers) + countCorrect(run.read.blanks);
+  t.textContent = qc + "/" + (r.qs.length + r.blanks.length);
+}
+
+/* ============================================================
+   FINISH LESSON
+   ============================================================ */
+function finishLesson() {
+  const l = run.lesson;
+  const total = l.blanks.length + l.quiz.length + l.reading.qs.length + l.reading.blanks.length;
+  const correct = countCorrect(run.blanks) + countCorrect(run.quiz.answers) + countCorrect(run.read.answers) + countCorrect(run.read.blanks);
+  const pct = Math.round((correct / total) * 100);
+  const stars = starsFor(pct);
+  let bonus = 25 + stars * 10;
+  const prev = lessonRecord(l.day);
+  const best = prev && prev.done ? Math.max(prev.pct || 0, pct) : pct;
+
+  state.days[l.day] = {
+    done: true,
+    pct: best,
+    stars: Math.max(prev && prev.done ? prev.stars || 0 : 0, stars),
+    date: dstr(),
+    lastPct: pct
+  };
+  touchStreak();
+  addXp(bonus);
+  saveState();
+  if (pct >= 65) confetti();
+
+  const next = LESSONS.find(function (x) { return x.day === l.day + 1; });
+  let msg;
+  if (pct >= 90) msg = "Odlično. Ova lekcija je tvoja: sutra ide nova.";
+  else if (pct >= 65) msg = "Vrlo dobro. Pogledaj šta nije išlo i nastavi dalje.";
+  else msg = "Dobar pokušaj. Vrati se ovoj lekciji sutra: ponavljanje radi posao.";
+
+  const earned = state.xp - run.xpStart;
+
+  document.getElementById("main").innerHTML =
+    '<div class="done-wrap">' +
+      '<div class="ring" style="--p:' + pct + '"><span class="val">' + pct + "%</span></div>" +
+      '<div class="bigstars">' + [0, 1, 2].map(function (i) {
+        return '<span style="color:' + (i < stars ? "var(--gold)" : "var(--offset-2)") + '"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + ICONS.star + "</svg></span>";
+      }).join("") + "</div>" +
+      "<h1>Dan " + l.day + " završen</h1>" +
+      '<p class="sub">' + msg + "</p>" +
+      '<div class="done-stats">' +
+        '<span class="chip ok">' + correct + " od " + total + " tačnih</span>" +
+        '<span class="chip gold">+' + earned + " XP</span>" +
+        '<span class="chip teal">Niz: ' + state.streak + (state.streak === 1 ? " dan" : " dana") + "</span>" +
+      "</div>" +
+      '<div class="done-actions">' +
+        '<button class="btn btn-ghost" id="toHome">Nazad na plan</button>' +
+        '<button class="btn btn-ghost" id="again">Ponovi lekciju</button>' +
+        (next ? '<button class="btn btn-primary" id="nextLesson">Dan ' + next.day + " " + ico("arrowR", 16) + "</button>" : '<button class="btn btn-primary" id="toExam">Završni ispit ' + ico("target", 16) + "</button>") +
+      "</div>" +
+    "</div>";
+
+  document.getElementById("toHome").addEventListener("click", function () { run = null; renderHome(); });
+  document.getElementById("again").addEventListener("click", function () { openLesson(l.day); });
+  const nl = document.getElementById("nextLesson");
+  if (nl) nl.addEventListener("click", function () { openLesson(next.day); });
+  const te = document.getElementById("toExam");
+  if (te) te.addEventListener("click", startExam);
+  syncStats();
+  window.scrollTo(0, 0);
+}
+
+/* ============================================================
+   EXAM
+   ============================================================ */
+function shuffled(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+function startExam() {
+  const pool = [];
+  LESSONS.forEach(function (l) {
+    l.quiz.forEach(function (q) { pool.push({ q: q.q, opts: q.opts, a: q.a, why: q.why, day: l.day }); });
+  });
+  const picked = shuffled(pool).slice(0, 20);
+  run = { mode: "exam", questions: picked, i: 0, answers: {}, xpStart: state.xp };
+  renderExam();
+}
+
+function renderExam() {
+  const qs = run.questions;
+  const i = run.i;
+  const q = qs[i];
+  const stateArr = qs.map(function (_, k) {
+    if (k < i) return run.answers[k] === true;
+    if (k === i) return "on";
+    return null;
+  });
+
+  document.getElementById("main").innerHTML =
+    '<div class="lesson-top"><button class="back" id="backHome">' + ico("arrowL", 16) + " Plan kursa</button></div>" +
+    '<div class="lesson-title"><div><span class="chip gold">Završni ispit</span><h1>Sve što si naučio</h1>' +
+      "<p>Dvadeset gramatičkih pitanja iz 18 lekcija. Bez žurbe, ali bez pomoći.</p></div>" +
+      (state.examBest !== null ? '<span class="chip">Najbolji rezultat: ' + state.examBest + "%</span>" : "") + "</div>" +
+    '<div class="progressline"><span style="width:' + Math.round((i / qs.length) * 100) + '%"></span></div>' +
+    '<section class="stage" id="stage">' + qcardHTML(q, i, qs.length, stateArr) + "</section>";
+
+  document.getElementById("backHome").addEventListener("click", function () { run = null; renderHome(); });
+
+  bindQCard(document.getElementById("stage"), q,
+    function (correct) { run.answers[i] = correct; },
+    function () {
+      if (i === qs.length - 1) finishExam();
+      else { run.i = i + 1; renderExam(); }
+    },
+    i === qs.length - 1 ? "Vidi rezultat" : "Dalje"
+  );
+  syncStats();
+  window.scrollTo(0, 0);
+}
+
+function finishExam() {
+  const total = run.questions.length;
+  const correct = countCorrect(run.answers);
+  const pct = Math.round((correct / total) * 100);
+  if (state.examBest === null || pct > state.examBest) state.examBest = pct;
+  touchStreak();
+  addXp(correct * 3);
+  saveState();
+  if (pct >= 70) confetti();
+  const earned = state.xp - run.xpStart;
+
+  document.getElementById("main").innerHTML =
+    '<div class="done-wrap">' +
+      '<div class="ring" style="--p:' + pct + '"><span class="val">' + pct + "%</span></div>" +
+      "<h1>Ispit završen</h1>" +
+      '<p class="sub">' + correct + " od " + total + " tačnih. " +
+        (pct >= 85 ? "Vladaš engleskim glagolskim vremenima." : pct >= 65 ? "Dobar nivo: ponovi dane gdje si griješio." : "Vrati se ključnim lekcijama i ponovi ispit za sedmicu.") + "</p>" +
+      '<div class="done-stats"><span class="chip gold">+' + earned + " XP</span>" +
+        '<span class="chip">Najbolji rezultat: ' + state.examBest + "%</span></div>" +
+      '<div class="done-actions"><button class="btn btn-ghost" id="toHome">Nazad na plan</button>' +
+      '<button class="btn btn-primary" id="retry">Ponovi ispit</button></div>' +
+    "</div>";
+
+  document.getElementById("toHome").addEventListener("click", function () { run = null; renderHome(); });
+  document.getElementById("retry").addEventListener("click", startExam);
+  syncStats();
+  window.scrollTo(0, 0);
+}
+
+/* ============================================================
+   INIT
+   ============================================================ */
+document.getElementById("brandBtn").addEventListener("click", function () { run = null; renderHome(); });
+
+let resetArmed = false;
+document.getElementById("resetBtn").addEventListener("click", function (e) {
+  const btn = e.currentTarget;
+  if (!resetArmed) {
+    resetArmed = true;
+    btn.textContent = "Sigurno? Dodirni još jednom da sve izbrišeš";
+    setTimeout(function () { resetArmed = false; btn.textContent = "Resetuj moj napredak"; }, 4000);
+    return;
+  }
+  state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+  saveState();
+  resetArmed = false;
+  btn.textContent = "Resetuj moj napredak";
+  run = null;
+  renderHome();
+  showToast("Napredak je resetovan");
+});
+
+renderHome();
+
+</script>
+</body>
+</html>

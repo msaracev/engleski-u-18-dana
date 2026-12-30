@@ -1545,6 +1545,7 @@ const ICONS = {
   check: '<path d="M20 6 9 17l-5-5"/>',
   x: '<path d="M18 6 6 18M6 6l12 12"/>',
   arrowR: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  skip: '<path d="M6 5l6 7-6 7"/><path d="M13 5l6 7-6 7"/>',
   arrowL: '<path d="M19 12H5M11 18l-6-6 6-6"/>',
   speaker: '<path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.6 9.2a4 4 0 0 1 0 5.6"/><path d="M18.2 6.6a8 8 0 0 1 0 10.8"/>',
   star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/>',
@@ -1665,8 +1666,9 @@ function confetti() {
 /* ---------- progress helpers ---------- */
 function lessonRecord(day) { return state.days[day] || null; }
 function isDone(day) { const r = lessonRecord(day); return !!(r && r.done); }
+function isSkipped(day) { const r = lessonRecord(day); return !!(r && r.skipped && !r.done); }
 function nextLesson() {
-  for (let i = 0; i < LESSONS.length; i++) if (!isDone(LESSONS[i].day)) return LESSONS[i];
+  for (let i = 0; i < LESSONS.length; i++) if (!isDone(LESSONS[i].day) && !isSkipped(LESSONS[i].day)) return LESSONS[i];
   return null;
 }
 function completedCount() { return LESSONS.filter(function (l) { return isDone(l.day); }).length; }
@@ -1707,7 +1709,8 @@ function renderHome() {
     for (let i = 0; i < 3; i++) starHtml += '<span style="color:' + (i < stars ? "var(--gold)" : "var(--offset-2)") + '">' + starFill + "</span>";
     const status = done
       ? '<span class="lc-status done">' + (rec.pct || 0) + "% · završeno</span>"
-      : isNext ? '<span class="chip terra">Sljedeće</span>' : '<span class="lc-status">Nije početo</span>';
+      : isNext ? '<span class="chip terra">Sljedeće</span>'
+      : isSkipped(l.day) ? '<span class="chip">Preskočeno</span>' : '<span class="lc-status">Nije početo</span>';
     return '<button class="lcard ' + (done ? "done" : "") + " " + (isNext ? "next" : "") + '" data-day="' + l.day + '">' +
       '<div class="lcard-top"><span class="lc-day">Dan ' + l.day + '</span><span class="chip ' + (done ? "ok" : "teal") + '">' + l.tag + "</span></div>" +
       "<h3>" + l.title + "</h3>" +
@@ -1778,6 +1781,20 @@ function openLesson(day) {
   renderLesson();
 }
 
+function skipDay() {
+  const l = run.lesson;
+  const answered = countCorrect(run.blanks) + countCorrect(run.quiz.answers) + countCorrect(run.read.answers) + countCorrect(run.read.blanks);
+  if (answered && !confirm("Već si počeo ovu lekciju. Ipak je preskočiti?")) return;
+  if (!isDone(l.day)) {
+    state.days[l.day] = Object.assign({}, lessonRecord(l.day) || {}, { skipped: true, skipDate: dstr() });
+    saveState();
+  }
+  const msg = "Dan " + l.day + " preskočen. Možeš se vratiti kad hoćeš.";
+  const next = LESSONS.find(function (x) { return x.day === l.day + 1; });
+  if (next) { openLesson(next.day); showToast(msg); }
+  else { run = null; renderHome(); showToast(msg); }
+}
+
 function renderLesson() {
   const l = run.lesson;
   const st = run.stage;
@@ -1798,6 +1815,7 @@ function renderLesson() {
     '<div class="progressline"><span style="width:' + Math.round((st / STAGES.length) * 100) + '%"></span></div>' +
     '<section class="stage" id="stage"></section>' +
     '<div class="footer-nav"><button class="btn btn-ghost" id="prevBtn">' + ico("arrowL", 16) + " " + (st === 0 ? "Izlaz" : "Nazad") + "</button>" +
+      (isDone(l.day) ? "" : '<button class="btn btn-ghost btn-sm" id="skipBtn">' + ico("skip", 15) + " Preskoči dan</button>") +
       '<div class="right"><span class="tally" id="tally"></span>' +
       '<button class="btn btn-primary" id="nextBtn">' + nextLabel + " " + ico("arrowR", 16) + "</button></div></div>";
 
@@ -1813,6 +1831,8 @@ function renderLesson() {
     if (run.stage === STAGES.length - 1) finishLesson();
     else { run.stage++; renderLesson(); }
   });
+  const skipBtn = document.getElementById("skipBtn");
+  if (skipBtn) skipBtn.addEventListener("click", skipDay);
   document.querySelectorAll(".steppill").forEach(function (p) {
     p.addEventListener("click", function () { run.stage = Number(p.dataset.stage); renderLesson(); });
   });
